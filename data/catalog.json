@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-12T09:42:58.384Z",
+ "builtAt": "2026-12-12T09:55:15.375Z",
  "stats": {
   "seen": 2076,
   "acc": 100,
@@ -30,7 +30,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "amazon",
@@ -71,7 +71,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -157,9 +157,9 @@
       "title": "Apple iPhone 16 (128 GB) - White with Face ID | Tax Paid | 2 Years Official Warranty",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "amazon",
@@ -185,9 +185,9 @@
       "title": "Apple iPhone 16 (128 GB) - Black with Face ID  Tax Paid  2 Years Official Warranty",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": true,
+      "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "jumia",
@@ -512,9 +512,9 @@
       "title": "iPhone 16e 128GB White 5G - Middle East Version",
       "version": "me",
       "versionLabel": "شرق أوسط",
-      "inStock": true,
+      "inStock": false,
       "seller": "XPRS",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -600,9 +600,9 @@
       "title": "Apple iPhone 16 Plus (128 GB) - Pink with Face ID, (2 years Official Warranty)",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "jumia": [
@@ -617,7 +617,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "jumia",
@@ -645,7 +645,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Dubai Phone Authorized seller",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -679,9 +679,9 @@
       "title": "Samsung Galaxy A36 5G, Android Smartphone, 256GB Storage, 8GB RAM, Black, 6x OS Upgrades, Large Display, Octa-Core Processor 1 Year Warranty/Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -696,7 +696,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -730,9 +730,9 @@
       "title": "Apple iPhone 16 Plus (256 GB) - Teal with Face ID | Tax Paid | 2 Years Official Warranty",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "jumia": [
@@ -745,9 +745,9 @@
       "title": "Apple iPhone 16 Plus , 256 GB , 8 GB , 5G , Single SIM - Black",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": true,
+      "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "jumia",
@@ -775,7 +775,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -891,9 +891,9 @@
       "title": "Galaxy A16 LTE, Android Smartphone, Dual SIM Mobile Phone, 4GB RAM, 128GB Storage, Black (1 Year Local Warranty)",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -908,7 +908,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -955,9 +955,9 @@
       "title": "Galaxy A07 Dual Sim 6GB RAM 128GB Storage Android Smartphone, 6.7-Inch Screen Size, Black- 1 Year Warranty/Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -972,7 +972,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -1114,9 +1114,9 @@
       "title": "Galaxy S26 FE 8GB RAM 256GB Storage Mobile Phone, Graphite",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -1131,7 +1131,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -1204,9 +1204,9 @@
       "title": "Galaxy A27 5G, 128GB Storage, 8GB RAM, Slim phone, Circle to Search, Object Eraser, Three lenses, IP64, Black - 1 Year Warranty/Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -1221,7 +1221,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "K&M The Future Makers",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -1294,9 +1294,9 @@
       "title": "Galaxy S25 FE, 5G, Smartphone, Android, 256GB Storage, 8GB RAM, Navy, Octa Core, 1.3GHz, 6.7-inch, Full HD, 120Hz-1 Year Warranty/Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ]
    }
@@ -1317,9 +1317,9 @@
       "title": "Galaxy A18 4G Smartphone - Dual SIM, 8GB RAM, 256GB Storage, Black - Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -1334,7 +1334,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ]
    }
@@ -1380,7 +1380,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ],
     "noon": [
@@ -1395,7 +1395,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -1457,7 +1457,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "jumia",
@@ -1680,7 +1680,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "2K Mobile",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -2234,7 +2234,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -2655,7 +2655,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      },
      {
       "store": "noon",
@@ -2985,7 +2985,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-12T09:55:15.375Z"
      }
     ]
    }
@@ -3196,5 +3196,7 @@
     ]
    }
   }
- ]
+ ],
+ "refreshedAt": "2026-12-12T09:55:15.375Z",
+ "lastRunCredits": 31
 }
