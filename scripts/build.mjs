@@ -1,4 +1,6 @@
 import fs from 'node:fs/promises';
+await fs.mkdir('dist/assets',{recursive:true});
+await fs.mkdir('dist/p',{recursive:true});
 const cat=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
 const readAt=new Date(cat.builtAt);
 const fmt=d=>new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(d);
