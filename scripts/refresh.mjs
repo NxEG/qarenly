@@ -31,6 +31,6 @@ for(const p of [...multi,...slice]){
     await new Promise(r=>setTimeout(r,350));
   }
 }
-cat.refreshedAt=now; cat.lastRunCredits=credits;
+cat.builtAt=now; cat.refreshedAt=now; cat.lastRunCredits=credits;
 await fs.writeFile('data/catalog.json',JSON.stringify(cat,null,1));
 console.log(JSON.stringify({credits,updated,dropped,products:multi.length+slice.length}));
