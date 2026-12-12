@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
-await fs.mkdir('dist/assets',{recursive:true});
-await fs.mkdir('dist/p',{recursive:true});
+await fs.mkdir('assets',{recursive:true});
+await fs.mkdir('p',{recursive:true});
 const cat=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
 const _all=cat.products.flatMap(p=>Object.values(p.offers).flat().map(o=>Date.parse(o.readAt||cat.builtAt))).filter(n=>!isNaN(n));
 const readAt=new Date(_all.length?Math.max(..._all):Date.parse(cat.builtAt));
@@ -187,11 +187,11 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
 }));
 render();
 </script></body></html>`;
-await fs.writeFile('dist/index.html',idx);
-await fs.writeFile('dist/assets/site.css',css);
+await fs.writeFile('index.html',idx);
+await fs.writeFile('assets/site.css',css);
 
 // product pages
-await fs.mkdir('dist/p',{recursive:true});
+await fs.mkdir('p',{recursive:true});
 for(const p of products){
   const all=p.offers.slice().sort((a,b)=>a.price-b.price);
   const byStore={};
@@ -231,10 +231,10 @@ for(const p of products){
      </div>
    </div></div></section>
    <footer class="site"><div class="wrap row"><span>قارنلي — مقارنة أسعار، مش متجر.</span><span>آخر تحديث للكتالوج: ${fmt(readAt)}</span></div></footer></body></html>`;
-  await fs.writeFile(`dist/p/${p.id}.html`,page);
+  await fs.writeFile(`p/${p.id}.html`,page);
 }
 // sitemap + robots
-await fs.writeFile('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>/</loc></url>${products.map(p=>`<url><loc>/p/${p.id}.html</loc></url>`).join('')}</urlset>`);
-await fs.writeFile('dist/robots.txt','User-agent: *\nAllow: /\n');
+await fs.writeFile('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>/</loc></url>${products.map(p=>`<url><loc>/p/${p.id}.html</loc></url>`).join('')}</urlset>`);
+await fs.writeFile('robots.txt','User-agent: *\nAllow: /\n');
 console.log('pages',products.length+1,'stores',stores.join(','),'built',fmt(readAt));
 console.log(products.slice(0,8).map(p=>p.nameAr+' | '+p.cheapest.price).join('\n'));
