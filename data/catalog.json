@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-12T10:04:00.036Z",
+ "builtAt": "2026-12-12T10:06:09.873Z",
  "stats": {
   "seen": 2076,
   "acc": 100,
@@ -30,7 +30,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "amazon",
@@ -71,7 +71,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -159,7 +159,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "amazon",
@@ -187,7 +187,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "jumia",
@@ -514,7 +514,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": false,
       "seller": "XPRS",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -602,7 +602,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "jumia": [
@@ -617,7 +617,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "jumia",
@@ -645,7 +645,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Dubai Phone Authorized seller",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -681,7 +681,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -696,7 +696,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -732,7 +732,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "jumia": [
@@ -747,7 +747,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "jumia",
@@ -775,7 +775,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -893,7 +893,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -908,7 +908,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -957,7 +957,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -972,7 +972,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -1116,7 +1116,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -1131,7 +1131,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -1206,7 +1206,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -1221,7 +1221,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "K&M The Future Makers",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -1296,7 +1296,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ]
    }
@@ -1319,7 +1319,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -1334,7 +1334,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ]
    }
@@ -1380,7 +1380,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ],
     "noon": [
@@ -1395,7 +1395,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -1457,7 +1457,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "jumia",
@@ -1680,7 +1680,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "2K Mobile",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -2234,7 +2234,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -2655,7 +2655,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      },
      {
       "store": "noon",
@@ -2985,7 +2985,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-12T10:04:00.036Z"
+      "readAt": "2026-12-12T10:06:09.873Z"
      }
     ]
    }
@@ -3197,6 +3197,6 @@
    }
   }
  ],
- "refreshedAt": "2026-12-12T10:04:00.036Z",
+ "refreshedAt": "2026-12-12T10:06:09.873Z",
  "lastRunCredits": 31
 }
