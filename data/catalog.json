@@ -1,0 +1,3200 @@
+{
+ "builtAt": "2026-12-12T09:42:58.384Z",
+ "stats": {
+  "seen": 2076,
+  "acc": 100,
+  "start": 116,
+  "model": 27,
+  "storage": 5,
+  "dup": 98,
+  "kept": 208,
+  "outlier": 0
+ },
+ "review": [],
+ "products": [
+  {
+   "key": "Samsung|galaxy a17|256",
+   "brand": "Samsung",
+   "model": "galaxy a17",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 16699,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FND1XJCN",
+      "image": "https://m.media-amazon.com/images/I/7185LtCNhbL._AC_UL320_.jpg",
+      "title": "Galaxy A17 LTE, Android Smartphone, 256GB Storage, 8GB RAM, Blue, 6x OS Upgrades, Large Display, 50MP OIS Camera - 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "amazon",
+      "price": 16699,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FNCZKDS2",
+      "image": "https://m.media-amazon.com/images/I/61Ni-LageEL._AC_UL320_.jpg",
+      "title": "Galaxy A17 LTE, Android Smartphone, 256GB Storage, 8GB RAM, Black, 6x OS Upgrades, Large Display, 50MP OIS Camera- 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "amazon",
+      "price": 17200,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FNCYRVZ4",
+      "image": "https://m.media-amazon.com/images/I/71ybmzfTkHL._AC_UL320_.jpg",
+      "title": "Galaxy A17 LTE, Android Smartphone, 256GB Storage, 8GB RAM, Gray, 6x OS Upgrades, Large Display, 50MP OIS Camera - 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 16699,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-light-blue-8gb-ram-256gb-middle-east-version/N70214292V/p/?o=d320278061acdbcf",
+      "image": "https://f.nooncdn.com/p/pzsku/Z4E5E81E4C7642DCF7DB2Z/45/_/1772091394/55f601c7-2308-461c-b9ec-92e2330db756.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Light Blue  8GB RAM 256GB  - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 16699,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?o=e7400e61206245aa",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC23004F18866BE534A7CZ/45/_/1772091159/8bc2da34-2ffd-41e2-95d5-07bf76987f9b.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Black 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 16699,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=aa8c7a4a6b430d8b",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Gray 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 18444,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-black-8gb-256gb-5g-middle-east-version/N70202458V/p/?o=ff19cec1a74732de",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC7339201765BCD7A37B5Z/45/_/1772091264/aba96d86-0c9a-455d-bd8d-0a3179ef8f9b.jpg",
+      "title": "Galaxy A17 Dual SIM Black 8GB 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 18444,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-blue-8gb-256gb-5g-middle-east-version/N70202457V/p/?o=c38beadbb069657b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z9B67C20E73AC2EC55B00Z/45/_/1772091320/d599503c-f005-41cb-8ba1-56f4bb331588.jpg",
+      "title": "Galaxy A17 Dual SIM Blue 8GB 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 18444,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-gray-8gb-256gb-5g-middle-east-version/N70202456V/p/?o=db01b29f61b8479c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z020A2AE6891C6407D3EAZ/45/_/1790066543/b772b854-497d-4d2c-8dd0-1ccddbc39244.jpg",
+      "title": "Galaxy A17 Dual SIM Gray 8GB 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 16|128",
+   "brand": "Apple",
+   "model": "iphone 16",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 64999,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DGHN7913",
+      "image": "https://m.media-amazon.com/images/I/61+eDlSTiqL._AC_UL320_.jpg",
+      "title": "Apple iPhone 16 (128 GB) - White with Face ID | Tax Paid | 2 Years Official Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "amazon",
+      "price": 65699,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DGJ8YZDF",
+      "image": "https://m.media-amazon.com/images/I/61DjMd76QnL._AC_UL320_.jpg",
+      "title": "Apple iPhone 16 (128 GB) - Pink with Face ID | Tax Paid | 2 Years Official Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 57618,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/iphone-16-128-gb-black-with-face-id-tax-paid-2-years-official-warranty-apple-mpg3963014.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/24/2440531/1.jpg?3070",
+      "title": "Apple iPhone 16 (128 GB) - Black with Face ID  Tax Paid  2 Years Official Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 59222,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-ram-6.1-inch-smart-phone-5g-teal-125393846.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/64/8393521/1.jpg?7447",
+      "title": "Apple iPhone 16 Single SIM 128GB/8GB -  RAM 6.1 Inch - Smart Phone 5G - Teal",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 59222,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-6.1-mobile-phone-5g-with-facetime-teal-130461644.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/44/6164031/1.jpg?2950",
+      "title": "Apple iPhone 16 Single SIM 128GB/8GB - 6.1\" Mobile Phone 5G (With FaceTime) - Teal",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61150,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-black-with-face-id-tax-paid-2-years-official-warranty-135490366.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/66/3094531/1.jpg?6868",
+      "title": "Apple iPhone 16 128GB Black with Face ID - Tax Paid - 2 Years Official Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61200,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-black-2years-warranty-by-abm-134538508.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/80/5835431/1.jpg?0852",
+      "title": "Apple iPhone 16 Single SIM 128GB/8GB - Black 2years warranty by ABM",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-black-125249811.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/11/8942521/1.jpg?2956",
+      "title": "Apple iPhone 16 Single SIM 128GB/8GB - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-6.1-mobile-phone-5g-with-facetime-ultramarine-119511209.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/90/2115911/1.jpg?7966",
+      "title": "Apple IPhone 16 Single SIM 128GB/8GB -  6.1\" Mobile Phone 5G (With Facetime) - Ultramarine",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-6.1-mobile-phone-5g-with-facetime-ultramarine-130461516.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/61/5164031/1.jpg?7877",
+      "title": "Apple IPhone 16 Single SIM 128GB/8GB -  6.1\" Mobile Phone 5G (With Facetime) - Ultramarine",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-6.1-mobile-phone-5g-with-facetime-black-130461611.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/11/6164031/1.jpg?7967",
+      "title": "Apple IPhone 16 Single SIM 128GB/8GB -  6.1\" Mobile Phone 5G (With Facetime) - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 61777,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-6.1-mobile-phone-5g-with-facetime-white-titanium-130461588.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/88/5164031/1.jpg?1539",
+      "title": "Apple IPhone 16 Single SIM 128GB/8GB -  6.1\" Mobile Phone 5G (With Facetime) - White Titanium",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 62369,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-ultramarine-134356881.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/18/8653431/1.jpg?3911",
+      "title": "Apple iPhone 16 128GB Ultramarine",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 62369,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-5g-teal-2-years-abm-warranty-135494091.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/19/0494531/1.jpg?4137",
+      "title": "Apple iPhone 16 128GB 5G Teal - 2 Years ABM Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 66600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-pink-tax-paid-warranty-2-years-133934244.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/44/2439331/1.jpg?7014",
+      "title": "Apple iPhone 16 128GB Pink, Tax Paid, Warranty 2 Years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 66600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-ultramarine-2-years-warranty-tax-paid-134196122.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/22/1691431/1.jpg?9285",
+      "title": "Apple iPhone 16 128GB Ultramarine 2 Years Warranty Tax Paid",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 66600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-black-tax-paid-warranty-2-years-133934239.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/93/2439331/1.jpg?6909",
+      "title": "Apple iPhone 16 128GB Black, Tax Paid, Warranty 2 years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 66600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-white-tax-paid-2-years-warranty-134249005.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/50/0942431/1.jpg?8390",
+      "title": "Apple iPhone 16 128GB White Tax Paid 2 Years Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 66600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-teal-2-years-warranty-tax-paid-134196139.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/93/1691431/1.jpg?9494",
+      "title": "Apple iPhone 16 128GB Teal 2 Years Warranty Tax Paid",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 68880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-5g-teal-134600815.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/51/8006431/1.jpg?9435",
+      "title": "Apple iPhone 16 - 128GB, 5G - Teal",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 68880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-5g-white-134600854.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/45/8006431/1.jpg?9963",
+      "title": "Apple iPhone 16 - 128GB, 5G - White",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 68880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-5g-black-134600813.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/31/8006431/1.jpg?9301",
+      "title": "Apple iPhone 16 - 128GB, 5G - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 68880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-5g-ultramarine-134600828.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/82/8006431/1.jpg?9811",
+      "title": "Apple iPhone 16 - 128GB, 5G - Ultramarine",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 73299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-5g-8gb-ram-128gb-storage-6.1-inch-super-retina-xdr-oled-a18-chip-dual-48mp-camera-ios-18-135503415.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/51/4305531/1.jpg?3066",
+      "title": "Apple iPhone 16 5G 8GB RAM 128GB Storage 6.1 Inch Super Retina XDR OLED A18 Chip Dual 48MP Camera iOS 18",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 73299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-6.1-super-retina-xdr-oled-a18-48mp-dual-camera-5g-135503472.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/4305531/1.jpg?3877",
+      "title": "Apple iPhone 16 - 128GB - 6.1 Super Retina XDR OLED - A18 - 48MP Dual Camera - 5G",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 73299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-6.1-inch-super-retina-xdr-a18-chip-48mp-dual-camera-5g-135503405.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/50/4305531/1.jpg?3062",
+      "title": "Apple iPhone 16 - 128GB - 6.1-Inch Super Retina XDR - A18 Chip - 48MP Dual Camera - 5G",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 73299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-5g-8gb-ram-128gb-storage-6.1-inch-super-retina-xdr-oled-a18-chip-dual-48mp-camera-ios-18-135503423.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/32/4305531/1.jpg?2920",
+      "title": "Apple iPhone 16 5G 8GB RAM 128GB Storage 6.1 Inch Super Retina XDR OLED A18 Chip Dual 48MP Camera iOS 18",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 49500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16e-128gb-white-5g-middle-east-version/N70154965V/p/?o=f1b82dfe994c7b3e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZCD289D42DAD9A61B1983Z/45/_/1779093925/8c3855a5-50b1-46f7-9677-9b72b666a706.jpg",
+      "title": "iPhone 16e 128GB White 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "XPRS",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 61180.85,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-128gb-black-5g-middle-east-version/N70105548V/p/?o=e9c00dc31271a3fd",
+      "image": "https://f.nooncdn.com/p/pzsku/Z42D1FD9CD4DCB95D188DZ/45/_/1779094932/c0f21dbc-1307-40fe-87e3-5ac5964d80a0.jpg",
+      "title": "iPhone 16 128GB Black 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 61999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-128gb-ultramarine-5g-middle-east-version/N70105549V/p/?o=f5d8d82d93abe4eb&nav_ctx=eyJucCI6dHJ1ZX0.lSedWJ9IJsD8sBQieR_PUQ",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA265C544AB2D6635F7F1Z/45/_/1779094576/27c94a34-2484-45b4-8863-d4150a678ad0.jpg",
+      "title": "iPhone 16 128GB Ultramarine 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "2K Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 62998.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-128gb-teal-5g-middle-east-version/N70105550V/p/?o=c03e3c78d66d98ff",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2B498EB4316905F427B2Z/45/_/1779094434/3ffc56d9-b28e-438a-a122-5eddf2647e66.jpg",
+      "title": "iPhone 16 128GB Teal 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 63000,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-128gb-white-5g-middle-east-version/N70105551V/p/?o=ac233a7e3ce7243e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA34A5D553AD648A36B11Z/45/_/1779095094/5663fcfb-2906-4399-8695-5b352e10c2d5.jpg",
+      "title": "iPhone 16 128GB White 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dubai Phone Authorized seller",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 63247.8,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-128gb-pink-5g-middle-east-version/N70105547V/p/?o=c2e1c76fb9d6b89a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z64E29DBAB1784EEC638DZ/45/_/1779094466/20b814ea-26e3-4a87-91c9-160357a67d4f.jpg",
+      "title": "iPhone 16 128GB Pink 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 16 plus|128",
+   "brand": "Apple",
+   "model": "iphone 16 plus",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 69990,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DGJ6JS1D",
+      "image": "https://m.media-amazon.com/images/I/71GboE2uUUL._AC_UL320_.jpg",
+      "title": "Apple iPhone 16 Plus (128 GB) - Pink with Face ID, (2 years Official Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 79500,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-plus-128gb-white-tax-paid-warranty-2-years-133934275.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/57/2439331/1.jpg?7621",
+      "title": "Apple iPhone 16 Plus 128GB White Tax Paid Warranty 2 years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 79500,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-plus-128gb-ultramarine-tax-paid-warranty-2-years-133934258.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/85/2439331/1.jpg?7394",
+      "title": "Apple iPhone 16 Plus 128GB Ultramarine Tax Paid Warranty 2 Years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 69500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-plus-128gb-white-5g-middle-east-version/N70105537V/p/?o=abf2a495c6cfabae",
+      "image": "https://f.nooncdn.com/p/pzsku/Z7DCFF2FA3266C9BE3655Z/45/_/1779094804/30e67de0-d123-4c83-a0a4-a65d533ee3b0.jpg",
+      "title": "iPhone 16 Plus 128GB White 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dubai Phone Authorized seller",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 79500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-plus-128gb-ultramarine-5g-middle-east-version/N70105526V/p/?o=e8e288f245e7fc1b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z81B2DAB29350C8280186Z/45/_/1779095021/e69f3ecc-1f04-4447-811b-a6079a709c5f.jpg",
+      "title": "iPhone 16 Plus 128GB Ultramarine 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Techmart Marketplace",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a36|256",
+   "brand": "Samsung",
+   "model": "galaxy a36",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 24000,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DZHNWVV6",
+      "image": "https://m.media-amazon.com/images/I/61L1axyHpqL._AC_UL320_.jpg",
+      "title": "Samsung Galaxy A36 5G, Android Smartphone, 256GB Storage, 8GB RAM, Black, 6x OS Upgrades, Large Display, Octa-Core Processor 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 20999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?o=a892dc9152f1d3ce",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF8497F284E09C47F72EEZ/45/_/1772091241/70e46c9f-e3d1-45c4-a722-6fe7a29d8da2.jpg",
+      "title": "Galaxy A36 5G Dual SIM Awesome Black 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 20999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a36-5g-dual-sim-awesome-white-8gb-ram-256gb-middle-east-version/N70158921V/p/?o=e8faa407200c3bec",
+      "image": "https://f.nooncdn.com/p/pzsku/Z63E803B18D0F958307EDZ/45/_/1772090943/825d7a14-f2a3-448e-b7ac-7fa09c6454f9.jpg",
+      "title": "Galaxy A36 5G Dual SIM Awesome White 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 16 plus|256",
+   "brand": "Apple",
+   "model": "iphone 16 plus",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 73990,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DGHSRLXF",
+      "image": "https://m.media-amazon.com/images/I/71Lw1l2PScL._AC_UL320_.jpg",
+      "title": "Apple iPhone 16 Plus (256 GB) - Teal with Face ID | Tax Paid | 2 Years Official Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 72999,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-plus-256-gb-8-gb-5g-single-sim-black-135179374.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/47/3971531/1.jpg?7872",
+      "title": "Apple iPhone 16 Plus , 256 GB , 8 GB , 5G , Single SIM - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 79990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-16-plus-256gb-5g-black-134611120.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/02/1116431/1.jpg?7527",
+      "title": "Apple iPhone 16 Plus - 256GB, 5G - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 70444,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-plus-256gb-black-5g-middle-east-version/N70105539V/p/?o=cb7b9c755abaff0c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC6D95FC4ED19B5DAF925Z/45/_/1779094901/a2afe378-6b13-45b2-9a62-7ac17d3c4a24.jpg",
+      "title": "iPhone 16 Plus 256GB Black 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 70500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-plus-256gb-white-5g-middle-east-version/N70105541V/p/?o=cb4629730f37074d",
+      "image": "https://f.nooncdn.com/p/pzsku/ZB0B0187ECC6EB6E4605EZ/45/_/1779094827/a2ea0d5f-66b4-4030-8355-fbc6af92b095.jpg",
+      "title": "iPhone 16 Plus 256GB White 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dubai Phone Authorized seller",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 74444,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-16-plus-256gb-ultramarine-5g-middle-east-version/N70105540V/p/?o=e13c4d3c26f6680e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z38169E9A49615EDFDBBCZ/45/_/1779095180/e055644a-8745-4dd7-97d3-5cb118e00057.jpg",
+      "title": "iPhone 16 Plus 256GB Ultramarine 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Redmi|redmi note 15|512",
+   "brand": "Redmi",
+   "model": "redmi note 15",
+   "storage": 512,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 22250,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0GCPQ9LCP",
+      "image": "https://m.media-amazon.com/images/I/61j8Vm1oXAL._AC_UL320_.jpg",
+      "title": "XIAOMI Redmi Note 15 5G Smartphone (12+512 GB) – Ultra-thin design, IP66 water protection, 108 MP camera, 6.77\" FHD+ display, Black,18 Months Local Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "HONOR|x6|256",
+   "brand": "HONOR",
+   "model": "x6",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 15300,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FD9XKGDT",
+      "image": "https://m.media-amazon.com/images/I/513-qJED3eL._AC_UL320_.jpg",
+      "title": "HONOR X6c 6GB RAM 256GB Storage, 50MP AI Camera, MediaTek Helio Midnight Black |1 year manufacturer warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Redmi|redmi note 11 pro|128",
+   "brand": "Redmi",
+   "model": "redmi note 11 pro",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 13499,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B09Y9G2ZRY",
+      "image": "https://m.media-amazon.com/images/I/61vIV+riREL._AC_UL320_.jpg",
+      "title": "Xiaomi Redmi Note 11 Pro 4G Volte 128GB, 8GB 108MP Camera Night Mode Phone (Polar White, 6.67In), Bluetooth",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a16|128",
+   "brand": "Samsung",
+   "model": "galaxy a16",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 11850,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DM1S54MZ",
+      "image": "https://m.media-amazon.com/images/I/61Lp1UcxeLL._AC_UL320_.jpg",
+      "title": "Galaxy A16 LTE, Android Smartphone, Dual SIM Mobile Phone, 4GB RAM, 128GB Storage, Black (1 Year Local Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 11499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3EE4060261087B13A3CCZ/45/_/1772091358/b4cee4a6-47bd-4e22-a5c8-218696c43628.jpg",
+      "title": "Galaxy A16 4G Dual SIM Light Green 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 11550,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a16-dual-sim-4g-black-4gb-ram-128gb-middle-east-version/N70126887V/p/?o=b9f634e248d0628a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3423916CAF5B372ED84CZ/45/_/1772091258/892fc0fe-44b5-4d18-ae7f-7698bea9dad8.jpg",
+      "title": "Galaxy A16 Dual SIM 4G Black 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 11644.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a16-4g-dual-sim-gray-4gb-ram-128gb-middle-east-version/N70126886V/p/?o=f523943d8f3c28db",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA70771B2E1B683BFC288Z/45/_/1772092592/18acdbe2-dacf-4492-9f52-ed0cc63dacc6.jpg",
+      "title": "Galaxy A16 4G Dual SIM Gray 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a07|128",
+   "brand": "Samsung",
+   "model": "galaxy a07",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 12090,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FR9D6F1S",
+      "image": "https://m.media-amazon.com/images/I/51d-hNJAdBL._AC_UL320_.jpg",
+      "title": "Galaxy A07 Dual Sim 6GB RAM 128GB Storage Android Smartphone, 6.7-Inch Screen Size, Black- 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 11350,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-black-4gb-128gb-4g-middle-east-version/N70202444V/p/?o=ca79cbb3be2a1d3f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z549671868916F4FF4EDDZ/45/_/1772090996/b1db39df-fa0e-4616-a5e5-39b6011b45c1.jpg",
+      "title": "Galaxy A07 Dual SIM Black 4GB 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 11899,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-green-6gb-ram-128gb-4g-middle-east-version/N70213061V/p/?o=b37f0a703457bc0f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z51D1BF249D0A1A7C6F50Z/45/_/1772091237/7b3c75a4-9cf6-42ba-8e4c-9f405318f52a.jpg",
+      "title": "Galaxy A07 Dual SIM Green 6GB Ram 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 11999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-black-6gb-ram-128gb-4g-middle-east-version/N70213059V/p/?o=f2d5bcec8701304e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z4E9629A409CCB1DC66CDZ/45/_/1772091223/8511140d-7081-4392-a33d-b203d746f358.jpg",
+      "title": "Galaxy A07 Dual SIM Black 6GB Ram 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "E-TM Mega  Home",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12604.9,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-light-violet-6gb-ram-128gb-4g-middle-east-version/N70213062V/p/?o=cb781e3ea6bc07db",
+      "image": "https://f.nooncdn.com/p/pzsku/Z97AD0B4537E220DE8B3CZ/45/_/1772090803/9262afa3-9a95-410a-8895-769faafa6eda.jpg",
+      "title": "Galaxy A07 Dual SIM Light Violet 6GB Ram 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a73|128",
+   "brand": "Samsung",
+   "model": "galaxy a73",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 19999,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B09WDGRRJB",
+      "image": "https://m.media-amazon.com/images/I/81L-vHXWLZL._AC_UL320_.jpg",
+      "title": "Galaxy A73 Android Smartphone, Dual SIM, 8GB RAM, 128GB Storage, Android Smartphone, 5G, Awesome Gray - 1 year Warranty",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy m55|128",
+   "brand": "Samsung",
+   "model": "galaxy m55",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 17100,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DNMMMJ1V",
+      "image": "https://m.media-amazon.com/images/I/71a3QoZJqPL._AC_UL320_.jpg",
+      "title": "Galaxy M55 5G, Android Smartphone, Dual SIM Mobile Phone, 8GB RAM, 128GB Storage, Light Green 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a16|256",
+   "brand": "Samsung",
+   "model": "galaxy a16",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 17100,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DM1MTMR4",
+      "image": "https://m.media-amazon.com/images/I/61lzvL4tAqL._AC_UL320_.jpg",
+      "title": "Galaxy A16 LTE, Android Smartphone, Dual SIM Mobile Phone, 8GB RAM, 256GB Storage, Gray (1 Year Local Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "amazon",
+      "price": 17100,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DM1TQX6P",
+      "image": "https://m.media-amazon.com/images/I/61Lp1UcxeLL._AC_UL320_.jpg",
+      "title": "Galaxy A16 LTE, Android Smartphone, Dual SIM Mobile Phone, 8GB RAM, 256GB Storage, Black (1 Year Local Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy s26|256",
+   "brand": "Samsung",
+   "model": "galaxy s26",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 39850,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0HHNYVPRH",
+      "image": "https://m.media-amazon.com/images/I/31kN1i3X9QL._AC_UL320_.jpg",
+      "title": "Galaxy S26 FE 8GB RAM 256GB Storage Mobile Phone, Graphite",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 39333,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-256gb-middle-east-version/N70408642V/p/?o=bab3bcdac2f4e58c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z1B30B9F9467D86C5AC6DZ/45/_/1787644587/2d484ce3-0ca2-4b8d-8fb0-dd892b5e28eb.jpg",
+      "title": "Galaxy S26 FE AI Dual SIM 5G Graphite 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 40211.05,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-fe-ai-dual-sim-5g-pistachio-8gb-ram-256gb-middle-east-version/N70408641V/p/?o=ce6e24ed7d9392ce",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3E967A0DFC03C2854D81Z/45/_/1787644586/674b3c03-ae5c-4df8-806c-65bef4a6fb39.jpg",
+      "title": "Galaxy S26 FE AI Dual SIM 5G Pistachio 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 40276,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-fe-ai-dual-sim-5g-blueberry-8gb-ram-256gb-middle-east-version/N70408643V/p/?o=c947d0e2ff9bf6ff",
+      "image": "https://f.nooncdn.com/p/pzsku/Z42B09064DE405784A7F3Z/45/_/1787644587/94fc424b-f12e-4652-ae14-990ea5a52315.jpg",
+      "title": "Galaxy S26 FE AI Dual SIM 5G Blueberry 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "K&M The Future Makers",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 54505.65,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-dual-sim-sky-blue-12gb-ram-256gb-5g-middle-east-version/N70283838V/p/?o=d45befc6866e2eda",
+      "image": "https://f.nooncdn.com/p/pzsku/Z4AEFE9F8D9AF4883A4E7Z/45/_/1772091186/f3d19086-ee07-4f60-b814-8a52ee9a781d.jpg",
+      "title": "Galaxy S26 Dual SIM Sky Blue 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 54505.65,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z97EF5BD81A8198536FCAZ/45/_/1772090771/ff9da7f6-56e5-4ae1-9b26-71d4bba9721b.jpg",
+      "title": "Galaxy S26 Dual SIM Cobalt Violet 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a27|128",
+   "brand": "Samsung",
+   "model": "galaxy a27",
+   "storage": 128,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 19522.71,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0H4LHT65T",
+      "image": "https://m.media-amazon.com/images/I/61Q7fgMddeL._AC_UL320_.jpg",
+      "title": "Galaxy A27 5G, 128GB Storage, 8GB RAM, Slim phone, Circle to Search, Object Eraser, Three lenses, IP64, Black - 1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 17200,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-blue-6gb-ram-128gb-middle-east-version/N70379500V/p/?o=dc4f97444de9057c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z7D2EB9DD4BDC00065926Z/45/_/1781872532/8660f20c-4e46-45ae-88e4-07d1182d4426.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Blue 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "K&M The Future Makers",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 17500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-black-6gb-ram-128gb-middle-east-version/N70379502V/p/?o=b4c83238a8066d5f",
+      "image": "https://f.nooncdn.com/p/pzsku/ZBAF734B2A12F4E5C3489Z/45/_/1781872538/808914b4-df44-4bc7-af05-4a2cbad9572b.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Black 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 17899,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-black-8gb-ram-128gb-middle-east-version/N70379504V/p/?o=c9b57948a86e41da",
+      "image": "https://f.nooncdn.com/p/pzsku/ZAF5B6FFADA89120E56FBZ/45/_/1790850239/4cd6e8b1-5f0c-43af-8f15-9d55e7152628.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Black 8GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 17899,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-blue-8gb-ram-128gb-middle-east-version/N70379501V/p/?o=d5a5b5ad65e7dabb",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA76895D108028BC13525Z/45/_/1790850183/590c41a7-e32d-4d5f-95f9-8c47978ef323.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Blue 8GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 18499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-light-pink-8gb-ram-128gb-middle-east-version/N70379499V/p/?o=b21ff52b31ea4e8e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2DF9D02A908ECB054C7DZ/45/_/1790850135/0f8d732b-74e5-4879-b0f1-a30f16fb1d66.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Light Pink 8GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy s25|256",
+   "brand": "Samsung",
+   "model": "galaxy s25",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 39700,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0FPM1RTFS",
+      "image": "https://m.media-amazon.com/images/I/61O2g9s1cIL._AC_UL320_.jpg",
+      "title": "Galaxy S25 FE, 5G, Smartphone, Android, 256GB Storage, 8GB RAM, Navy, Octa Core, 1.3GHz, 6.7-inch, Full HD, 120Hz-1 Year Warranty/Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a18|256",
+   "brand": "Samsung",
+   "model": "galaxy a18",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 22533.65,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0HNH5XZ91",
+      "image": "https://m.media-amazon.com/images/I/51L3hkP8MdL._AC_UL320_.jpg",
+      "title": "Galaxy A18 4G Smartphone - Dual SIM, 8GB RAM, 256GB Storage, Black - Local Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 19099,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70440080V/p/?o=f04907309c16ba0d",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF51052151F29C9E6BF79Z/45/_/1792585671/3d85074d-541c-46f4-983b-1c291dd082cc.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Black 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy m55|256",
+   "brand": "Samsung",
+   "model": "galaxy m55",
+   "storage": 256,
+   "offers": {
+    "amazon": [
+     {
+      "store": "amazon",
+      "price": 20499,
+      "currency": "EGP",
+      "url": "https://www.amazon.eg/dp/B0DNMLZBW9",
+      "image": "https://m.media-amazon.com/images/I/71+d4rChCCL._AC_UL320_.jpg",
+      "title": "Galaxy M55 5G, Android Smartphone, Dual SIM Mobile Phone, 8GB RAM, 256GB Storage, Denim Black 1 Year Warranty/China Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": false,
+      "seller": "Amazon.eg",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 13|128",
+   "brand": "Apple",
+   "model": "iphone 13",
+   "storage": 128,
+   "offers": {
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 43997,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-13-single-sim-5g-128gb4gb-midnight-134431344.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/44/3134431/1.jpg?8625",
+      "title": "Apple Iphone 13- - Single SIM 5G 128GB/4GB - Midnight",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 41999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-13-128gb-midnight-5g-with-facetime-international-version/N50838860A/p/?o=caab2a94ba1bc3cb",
+      "image": "https://f.nooncdn.com/p/pzsku/Z7CEEA419C80F48FE5E2FZ/45/_/1779199499/1fbbabb4-e68e-4d86-8ec8-4edfde327f49.jpg",
+      "title": "iPhone 13 128GB Midnight 5G With Facetime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 41999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-13-128gb-midnight-5g-uae-version/N50837748A/p/?o=c8edae9c7d8d4d3d",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC71E854E0D1A5B787803Z/45/_/1779093789/e9e14a03-77aa-4ece-82a1-d73ab0908f89.jpg",
+      "title": "iPhone 13 128GB Midnight 5G - UAE Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 42999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-13-128gb-starlight-5g-with-facetime-international-version/N50838226A/p/?o=a1f36a07ffc7aa8b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z27538508E0F4652D0D3DZ/45/_/1779199378/d0b5b28d-0e1e-4dac-a4fe-17fd7179f8e5.jpg",
+      "title": "iPhone 13 128GB Starlight 5G With Facetime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 42999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-13-128gb-starlight-5g-uae-version/N50838001A/p/?o=e74ef0d8670d34ec",
+      "image": "https://f.nooncdn.com/p/pzsku/Z60019D90E581D1B937A3Z/45/_/1779094520/2f3018f2-118e-41a4-9296-5d468eba7d22.jpg",
+      "title": "iPhone 13 128GB Starlight 5G - UAE Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 15|128",
+   "brand": "Apple",
+   "model": "iphone 15",
+   "storage": 128,
+   "offers": {
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 49469,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-5g-black-international-version-1-year-warranty-135408981.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/18/9804531/1.jpg?5556",
+      "title": "Apple iPhone 15 128GB 5G Black - International Version - 1 Year Warranty",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 49499,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-5g-blue-135292315.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/51/3292531/1.jpg?9790",
+      "title": "Apple Iphone 15 - 128GB, 5G - Blue",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 49969,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-5g-black-international-version-1-year-warranty-135493344.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/44/3394531/1.jpg?4016",
+      "title": "Apple iPhone 15 128GB 5G Black - International Version - 1 Year Warranty",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 50480,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/iphone-15-mobile-phone-6.1-inches-single-sim-5g-128gb6gb-black-apple-mpg3818724.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/69/1471001/1.jpg?1748",
+      "title": "Apple IPhone 15 Single SIM 5G 128GB/6GB - 6.1 Inches - Mobile Phone Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 53469,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-blue-tax-paid-warranty-2-years-134608812.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/21/8806431/1.jpg?4853",
+      "title": "Apple iPhone 15 128GB Blue Tax Paid warranty 2 years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 53469,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-black-tax-paid-2-years-warranty-by-abm-135490572.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/5094531/1.jpg?6937",
+      "title": "Apple iPhone 15 128GB Black - Tax Paid - 2 Years Warranty by ABM",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 53469,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-black-tax-paid-warranty-2-years-abm-134343369.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/96/3343431/1.jpg?6566",
+      "title": "Apple iPhone 15 128GB Black Tax Paid Warranty 2 Years ABM",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 53999,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-single-sim-5g-128gb6gb-6.1-inch-display-blue-133748555.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/55/5847331/1.jpg?1448",
+      "title": "Apple iPhone 15 Single SIM 5G 128GB/6GB - 6.1-inch Display - Blue",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 54444,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-black-local-warranty-133748669.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/96/6847331/1.jpg?3402",
+      "title": "Apple iPhone 15 - 128GB - Black (Local Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 55555,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-apple-iphone-15-128gb-black-one-year-warranty-135280919.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/91/9082531/1.jpg?6735",
+      "title": "Apple Apple iPhone 15 - 128GB - Black (One Year Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 55555,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-apple-iphone-15-128gb-blue-one-year-warranty-135279847.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/74/8972531/1.jpg?6614",
+      "title": "Apple Apple iPhone 15 - 128GB - Blue (One Year Warranty)",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 58880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-5g-black-134594816.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/61/8495431/1.jpg?3580",
+      "title": "Apple iPhone 15 - 128GB, 5G - Black",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 58880,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-5g-blue-134594817.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/71/8495431/1.jpg?3700",
+      "title": "Apple iPhone 15 - 128GB, 5G - Blue",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 59900,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-black-tax-paid-warranty-2-years-133934437.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/73/4439331/1.jpg?1663",
+      "title": "Apple iPhone 15 128GB Black Tax Paid Warranty 2 Years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 59900,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-blue-tax-paid-warranty-2-years-133934440.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/04/4439331/1.jpg?1798",
+      "title": "Apple iPhone 15 128GB Blue Tax Paid warranty 2 years",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 63299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-6.1-super-retina-xdr-oled-a16-bionic-48mp-dual-camera-5g-135503452.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/25/4305531/1.jpg?3854",
+      "title": "Apple iPhone 15 - 128GB - 6.1 Super Retina XDR OLED - A16 Bionic - 48MP Dual Camera - 5G",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 63299,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-6.1-super-retina-xdr-oled-a16-bionic-48mp-dual-camera-5g-135512953.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/35/9215531/1.jpg?3842",
+      "title": "Apple iPhone 15 - 128GB - 6.1 Super Retina XDR OLED - A16 Bionic - 48MP Dual Camera - 5G",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ],
+    "noon": [
+     {
+      "store": "noon",
+      "price": 51555,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-128gb-black-5g-middle-east-version/N53432546A/p/?o=b45893b004b571da",
+      "image": "https://f.nooncdn.com/p/pzsku/Z53E81F264126B7FC4844Z/45/_/1779095089/716d97c6-600a-4793-ba11-56a05205879b.jpg",
+      "title": "iPhone 15 128GB Black 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "2K Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 52555,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-128gb-blue-5g-middle-east-version/N53433265A/p/?o=b386fdaeef4a398a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z725F1B668FA052656C1FZ/45/_/1779094680/f58f4ffc-3169-426f-9871-b9314fbb482b.jpg",
+      "title": "iPhone 15 128GB Blue 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 54000,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-128gb-black-5g-with-facetime-international-version/N53433298A/p/?o=d6cc85ee4e6f46db&nav_ctx=eyJucCI6dHJ1ZX0.cVPIomiHecikKybnF5HsjQ",
+      "image": "https://f.nooncdn.com/p/pzsku/Z1A1EFC66C4CD0DC480F7Z/45/_/1779094989/35b94d36-5ec3-4e65-a890-391f6a2acd35.jpg",
+      "title": "iPhone 15 128GB Black 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 54000,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-128gb-blue-5g-with-facetime-international-version/N53433297A/p/?o=da929f2151bf018a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z8C9A31643D9D981C55D7Z/45/_/1779094597/d94862ac-ee1e-4135-adde-ecfa36d73251.jpg",
+      "title": "iPhone 15 128GB Blue 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 59900,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/apple-iphone-15-128gb-blue/N70368410V/p/?o=e146579b5898f97b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z85CA493B854EA49B70A2Z/45/_/1779094289/84738b23-6c96-4fe0-87fc-3cd9fd454bfd.jpg",
+      "title": "Apple iPhone 15 128GB Blue",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Techmart Marketplace",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "realme|realme 16 pro|256",
+   "brand": "realme",
+   "model": "realme 16 pro",
+   "storage": 256,
+   "offers": {
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 27600,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-256gb-12gb-ram-5g-pebble-grey-135425872.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/8524531/1.jpg?6502",
+      "title": "Realme 16 Pro Dual SIM, 256GB, 12GB RAM, 5G - Pebble Grey",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 28133,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-256gb-12gb-ram-5g-pebble-grey-135108734.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/43/7801531/1.jpg?4811",
+      "title": "Realme 16 Pro Dual SIM, 256GB, 12GB RAM, 5G - Pebble Grey",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 28388,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-5g-12gb-256gb-pebble-grey-135335559.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/95/5533531/1.jpg?8608",
+      "title": "Realme 16 Pro Dual SIM 5G 12GB - 256GB - Pebble Grey",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 28390,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-5g-12gb-256gb-master-gold-135335570.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/07/5533531/1.jpg?8615",
+      "title": "Realme 16 Pro Dual SIM 5G 12GB - 256GB - Master Gold",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/16-pro-dual-sim-5g-12gb-256gb-pebble-grey-realme-mpg3965205.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/75/5901531/1.jpg?5260",
+      "title": "Realme 16 Pro Dual SIM 5G 12GB - 256GB - Pebble Grey",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-256gb-12gb-ram-5g-master-gold-134929759.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/95/7929431/1.jpg?6433",
+      "title": "Realme 16 Pro Dual SIM, 256GB, 12GB RAM, 5G - Master Gold",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-dual-sim-256gb-12gb-ram-5g-pebble-grey-134929762.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/26/7929431/1.jpg?6553",
+      "title": "Realme 16 Pro Dual SIM, 256GB, 12GB RAM, 5G - Pebble Grey",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 30000,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/16-pro-dual-sim-5g-12gb-256gb-master-gold-realme-mpg3965274.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/93/3421531/1.jpg?8111",
+      "title": "Realme 16 Pro Dual SIM 5G 12GB - 256GB - Master Gold",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 38990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-plus-dual-sim-256gb-12gb-ram-5g-master-gold-134929775.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/57/7929431/1.jpg?6922",
+      "title": "Realme 16 Pro Plus Dual SIM, 256GB, 12GB RAM, 5G - Master Gold",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 39199,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-16-pro-plus-5g-12gb-ram-256gb-master-gold-135439290.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/09/2934531/1.jpg?9215",
+      "title": "Realme 16 Pro Plus 5G - 12GB RAM - 256GB - Master Gold",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "realme|realme 15 pro|256",
+   "brand": "realme",
+   "model": "realme 15 pro",
+   "storage": 256,
+   "offers": {
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 29399,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/15-pro-dual-sim-5g-256gb12gb-velvet-green-realme-mpg3929418.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/96/0332431/1.jpg?3053",
+      "title": "Realme 15 Pro Dual SIM 5G 256GB/12GB - Velvet Green",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29698,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-pro-5g-256gb12gb-flowing-silver-133900741.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/14/7009331/1.jpg?4836",
+      "title": "Realme 15 Pro 5G - 256GB/12GB - Flowing Silver",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29752,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-pro-5g-256gb12gb-velvet-green-134042043.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/34/0240431/1.jpg?4403",
+      "title": "Realme 15 Pro 5G - 256GB/12GB - Velvet Green",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-pro-dual-sim-256gb-12gb-ram-5g-velvet-green-134027924.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/42/9720431/1.jpg?8644",
+      "title": "Realme 15 Pro Dual SIM, 256GB, 12GB RAM, 5G - Velvet Green",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29990,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-pro-dual-sim-256gb-memory-12gb-ram-5g-flowing-silver-133836186.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/68/1638331/1.jpg?2270",
+      "title": "Realme 15 Pro Dual SIM, 256GB Memory, 12GB RAM, 5G, Flowing Silver",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 29999,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-pro-dual-sim-5g-256gb12gb-flowing-silver-134233073.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/37/0332431/1.jpg?3056",
+      "title": "Realme 15 Pro Dual SIM 5G 256GB/12GB - Flowing Silver",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "realme|realme 15|256",
+   "brand": "realme",
+   "model": "realme 15",
+   "storage": 256,
+   "offers": {
+    "jumia": [
+     {
+      "store": "jumia",
+      "price": 26640,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15-dual-sim-5g-12gb-256gb-suit-titanium-135335595.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/59/5533531/1.jpg?8702",
+      "title": "Realme 15 Dual SIM 5G 12GB - 256GB - Suit Titanium",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 30000,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15t-dual-sim-5g-12gb-256gb-suit-titanium-135124343.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/34/3421531/1.jpg?8114",
+      "title": "Realme 15T Dual SIM 5G 12GB - 256GB - Suit Titanium",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "jumia",
+      "price": 30199,
+      "currency": "EGP",
+      "url": "https://www.jumia.com.eg/realme-15t-dual-sim-5g-12gb-256gb-flowing-silver-135124402.html",
+      "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/20/4421531/1.jpg?8147",
+      "title": "Realme 15T Dual SIM 5G 12GB - 256GB - Flowing Silver",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": null,
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a17|128",
+   "brand": "Samsung",
+   "model": "galaxy a17",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 13499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-4gb-ram-128gb-middle-east-version/N70214276V/p/?o=ae4264dd3b5c574f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z12A88795FAFFA6771411Z/45/_/1772091265/5801e654-c898-4d02-b8c8-30600ddb5fb4.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Black 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 13499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-gray-4gb-ram-128gb-middle-east-version/N70214283V/p/?o=b5c330c66393be4a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z7101B8F305CC698C10C8Z/45/_/1772091394/d04c745d-d85d-497d-b61a-0809345e7c26.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Gray 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 13499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-light-blue-4gb-ram-128gb-middle-east-version/N70214272V/p/?o=dfbcf7f0397cb3dd",
+      "image": "https://f.nooncdn.com/p/pzsku/Z42343BA7006BCDA9D79BZ/45/_/1772090796/9771d89a-7153-463d-907e-374fa3dbc8b9.jpg",
+      "title": "Galaxy A17 Dual SIM 4G  Light Blue 4GB RAM 128GB  - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 14499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N70214275V/p/?o=e8b956a4933d08ac",
+      "image": "https://f.nooncdn.com/p/pzsku/Z31ECA424BE18ABD648A3Z/45/_/1774535660/afd48ee6-3cda-4f22-ad0e-9a67c06e5e5a.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Black 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 14499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-gray-6gb-ram-128gb-middle-east-version/N70214273V/p/?o=fdfc09ae0f78b6cd",
+      "image": "https://f.nooncdn.com/p/pzsku/ZFD4746B5AFD9AAF1939EZ/45/_/1772091244/5a3d9949-adb7-4e91-83d9-b3a34eeaa8b4.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Gray 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 14499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-light-blue-6gb-ram-128gb-middle-east-version/N70214271V/p/?o=b250bd5ed7150e9e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC7A5E2CA5CE49FABEBADZ/45/_/1772091167/e86b6296-ae7a-4b01-9d92-2afebdf016c0.jpg",
+      "title": "Galaxy A17 Dual SIM 4G Light Blue  6GB RAM 128GB  - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 15474,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-black-6gb-128gb-5g-middle-east-version/N70202455V/p/?o=df456980cb42964c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC124FA7DA87DF0C52751Z/45/_/1772091208/81b693c7-6007-41fc-af1b-475e0aec2110.jpg",
+      "title": "Galaxy A17 Dual SIM Black 6GB 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "K&M The Future Makers",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 15680.55,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-gray-6gb-128gb-5g-middle-east-version/N70202453V/p/?o=be039dde25c7372a",
+      "image": "https://f.nooncdn.com/p/pzsku/ZBF9C4AFE93D329DE8CCEZ/45/_/1790066543/6f2a91b1-f95c-4b78-b506-877f3f177460.jpg",
+      "title": "Galaxy A17 Dual SIM Gray 6GB 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 15999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-blue-6gb-128gb-5g-middle-east-version/N70202454V/p/?o=dbba02469394b00a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z70B8AF4CCCC996D0F579Z/45/_/1772091272/bb275871-bb8e-4795-b729-609be32dea56.jpg",
+      "title": "Galaxy A17 Dual SIM Blue 6GB 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a18|128",
+   "brand": "Samsung",
+   "model": "galaxy a18",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 12999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-light-blue-4gb-ram-128gb-middle-east-version/N72469329V/p/?o=efec4e32eae55cde",
+      "image": "https://f.nooncdn.com/p/pzsku/Z8D971C4E181F3DF464B1Z/45/_/1792411698/f5fdfd4d-686e-4c7b-9342-c3f8aa22d30e.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Light Blue 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-black-4gb-ram-128gb-middle-east-version/N72469331V/p/?o=feb0143401858fbe",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0F0A0F3ECE2316C3EA56Z/45/_/1792411702/9a81c1f1-bbe6-4d76-88e7-3ff0fc4e8ae9.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Black 4GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 13999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N72469334V/p/?o=dd8a0b6547dd383a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z11F703507CBF45C1AB62Z/45/_/1792411705/5497c156-931a-44a9-a85f-18bbe479f10d.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Black 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 13999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-light-blue-6gb-ram-128gb-middle-east-version/N72469330V/p/?o=d135faa30ea71d6d",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDC560D987BBB02401CC0Z/45/_/1792411701/95b7639f-0755-4199-94d5-bd8279aec672.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Light Blue 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 13999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a18-dual-sim-4g-silver-6gb-ram-128gb-middle-east-version/N72469328V/p/?o=cedf89e570aab1cc",
+      "image": "https://f.nooncdn.com/p/pzsku/Z98720A2456C75B517AB5Z/45/_/1792411702/49b5618e-2c5e-4c16-9de7-ce2d8cafdac2.jpg",
+      "title": "Galaxy A18 Dual SIM 4G Silver 6GB RAM 128GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a08|128",
+   "brand": "Samsung",
+   "model": "galaxy a08",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 10785,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a08-dual-sim-dark-blue-4gb-ram-128gb-4g-middle-east-version/N70438830V/p/?o=c05f179cc5bcccaa",
+      "image": "https://f.nooncdn.com/p/pzsku/Z543DE361E910B68A6FE7Z/45/_/1790028140/966f0607-68af-4af5-9507-124448bbcda5.jpg",
+      "title": "Galaxy A08 Dual SIM Dark Blue 4GB RAM 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 10899,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a08-dual-sim-silver-4gb-ram-128gb-4g-middle-east-version/N70438869V/p/?o=ac69909c38e5ce2d",
+      "image": "https://f.nooncdn.com/p/pzsku/Z5BC266057C2A65A2945CZ/45/_/1790029373/7d3de12c-98ec-4e9c-966b-770a0ca956e6.jpg",
+      "title": "Galaxy A08 Dual SIM Silver 4GB RAM 128GB 4G- Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12555,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a08-dual-sim-dark-blue-6gb-ram-128gb-4g-middle-east-version/N70438871V/p/?o=f4f6f540226c63ce",
+      "image": "https://f.nooncdn.com/p/pzsku/Z64468A7DCE1675073D74Z/45/_/1790029345/c4e490be-e994-4ab1-adbe-dd1cbf833b66.jpg",
+      "title": "Galaxy A08 Dual SIM Dark Blue 6GB RAM 128GB 4G- Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12555,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a08-dual-sim-silver-6gb-ram-128gb-4g-middle-east-version/N70438870V/p/?o=bf54e7d8e43db5ac",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0E736D96A4CFBB0FE7E4Z/45/_/1790029312/2aeafe0c-d078-4912-ad6c-a487d91a6675.jpg",
+      "title": "Galaxy A08 Dual SIM Silver 6GB RAM 128GB 4G- Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12555,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a08-dual-sim-green-6gb-ram-128gb-4g-middle-east-version/N70438867V/p/?o=dc51f7cca05154ed",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3A4937A5553562F02AD6Z/45/_/1790029309/2c75d5b8-b26f-41f2-8c02-963f2d12d4fc.jpg",
+      "title": "Galaxy A08 Dual SIM Green 6GB RAM 128GB 4G- Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a37|128",
+   "brand": "Samsung",
+   "model": "galaxy a37",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 21400,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-charcoal-8gb-ram-128gb-5g-middle-east-version/N70320352V/p/?o=e98e836845f5001f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z386609FA03E5D6A6FE49Z/45/_/1775549730/3427d57c-8651-4a0a-b19b-a07766d95867.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Charcoal 8GB RAM 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "K&M The Future Makers",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 21447,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-128gb-5g-middle-east-version/N70320349V/p/?o=a5c5871eaf93037b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z8A8871511F1E62010C09Z/45/_/1775549729/8d96057b-a0fe-409f-b0d6-c96cffdb6791.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Graygreen 8GB RAM 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 22499.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-lavender-8gb-ram-128gb-5g-middle-east-version/N70320351V/p/?o=cf4a0fbcfe69143e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z91861D87EC167C12F357Z/45/_/1775549734/252bdc62-bee5-4fc1-af05-faab2581c146.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Lavender 8GB RAM 128GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a56|256",
+   "brand": "Samsung",
+   "model": "galaxy a56",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 25699,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/?o=aaefd1552a25b81c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZCF3C79F1A725B8790F53Z/45/_/1772091250/a96530d6-a004-411b-a566-f1715ddd57b8.jpg",
+      "title": "Galaxy A56 5G Dual SIM Awesome Graphite 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "E-TM Mega  Home",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy s26 ultra|256",
+   "brand": "Samsung",
+   "model": "galaxy s26 ultra",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 71500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-ultra-dual-sim-black-12gb-ram-256gb-5g-middle-east-version/N70283855V/p/?o=ce514bf727f223ad",
+      "image": "https://f.nooncdn.com/p/pzsku/Z14441105AC6E5956EAB6Z/45/_/1772091266/7a3e9add-7dd3-4c95-b0d7-31340eb6a06e.jpg",
+      "title": "Galaxy S26 Ultra Dual SIM Black 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 72400,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-ultra-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283856V/p/?o=cf01d39fb473f4ff",
+      "image": "https://f.nooncdn.com/p/pzsku/ZB48C953F8F55D473D0AEZ/45/_/1781074725/894a4d82-2558-4989-b48c-16d98f1994dc.jpg",
+      "title": "Galaxy S26 Ultra Dual SIM Cobalt Violet 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 73515.85,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-ultra-dual-sim-sky-blue-12gb-ram-256gb-5g-middle-east-version/N70283854V/p/?o=f5cbe009f133c4bc",
+      "image": "https://f.nooncdn.com/p/pzsku/Z1AFF0028F7CAFB8919B1Z/45/_/1781074721/79895698-d6a6-4c46-adfd-fef825392448.jpg",
+      "title": "Galaxy S26 Ultra Dual SIM Sky Blue 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 73515.9,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s26-ultra-dual-sim-white-12gb-ram-256gb-5g-middle-east-version/N70283857V/p/?o=cee26c731e93ac3e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2DB6D765CC67E45826DCZ/45/_/1772091357/fd05e0b8-13cd-4bbd-ad0b-c4040eebc857.jpg",
+      "title": "Galaxy S26 Ultra Dual SIM White 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a37|256",
+   "brand": "Samsung",
+   "model": "galaxy a37",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 23999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-charcoal-8gb-ram-256gb-5g-middle-east-version/N70320356V/p/?o=ab71161063209bdd",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2CFC4D6D6A46E8DC9A0BZ/45/_/1775549740/a54c6c85-7d2f-4f81-8c5a-949fe57020e2.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Charcoal 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 24499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-256gb-5g-middle-east-version/N70320354V/p/?o=e3918ca04abf060e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0F91687EA5ED5A047A12Z/45/_/1775549733/ebe372c8-5f0f-4586-96cb-ffa38644e02d.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Graygreen 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 24499,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-white-8gb-ram-256gb-5g-middle-east-version/N70320357V/p/?o=d8ff689d2d1cd72b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z7063AD47FBFA0B4F7E24Z/45/_/1775549734/497deba4-cb9f-4a27-89f2-073ddc32ff34.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome White 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 24900,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-lavender-8gb-ram-256gb-5g-middle-east-version/N70320355V/p/?o=b62bbd1de188562e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z89A4C3A189280E9AA743Z/45/_/1775549733/5a385560-07c5-4707-a4f9-c56053308f97.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Lavender 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 26500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-lavender-12gb-ram-256gb-5g-middle-east-version/N70358184V/p/?o=bff975a88954763e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZD02CAB0057A25667BB44Z/45/_/1776866646/d0203a17-84e4-4663-8503-fdf6b086d473.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Lavender 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 26808.75,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-graygreen-12gb-ram-256gb-5g-middle-east-version/N70358183V/p/?o=fd0d542cfc2757fa",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0583A9CCED2585935783Z/45/_/1776866554/e04aea9a-0530-4e70-b1e4-08b1fb54fe92.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Graygreen 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 26999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-charcoal-12gb-ram-256gb-5g-middle-east-version/N70358188V/p/?o=bf1a680b2d4c9a9f",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDD2E20E86F3BF9DA228AZ/45/_/1776866587/6e15efc1-dcc1-41d0-9a33-e746b60c7e78.jpg",
+      "title": "Galaxy A37 Dual SIM Awesome Charcoal 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a57|256",
+   "brand": "Samsung",
+   "model": "galaxy a57",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 29870,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-gray-8gb-ram-256gb-5g-middle-east-version/N70320368V/p/?o=f7e111364e4ec26b",
+      "image": "https://f.nooncdn.com/p/pzsku/ZCA1AB3E36640939D22A7Z/45/_/1775549733/6261e4aa-da07-46de-a46f-82bae17cf0ab.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Gray 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "XPRS",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 30333,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-navy-8gb-ram-256gb-5g-middle-east-version/N70320366V/p/?o=fd49442b6234277e",
+      "image": "https://f.nooncdn.com/p/pzsku/Z1BF3998311FAEF26F35CZ/45/_/1775549726/e1555ccf-eefd-4391-a353-29095cd5f950.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Navy 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 30371.3,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-lilac-8gb-ram-256gb-5g-middle-east-version/N70320369V/p/?o=aacb0c5f9e3d1c3b",
+      "image": "https://f.nooncdn.com/p/pzsku/ZFBA6B4FA7D5435F944EBZ/45/_/1775549735/f4adfb86-d25a-41ba-851f-325d0ace6361.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Lilac 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 32095,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-icyblue-8gb-ram-256gb-5g-middle-east-version/N70320367V/p/?o=e386bafea9b8d4cf",
+      "image": "https://f.nooncdn.com/p/pzsku/Z36CA7380525CF97EEE07Z/45/_/1775549726/490e8469-879a-4446-b3c8-21fea8d94ffa.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Icyblue 8GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Yalla Tager",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 33700,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-gray-12gb-ram-256gb-5g-middle-east-version/N70320364V/p/?o=f3c761ac88b8974c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZFEAF838B6D8647684EF6Z/45/_/1775549735/bba64273-da88-4e0e-9a46-28d1ee0d830b.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Gray 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 34500,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-navy-12gb-ram-256gb-5g-middle-east-version/N70320362V/p/?o=bc47c2a19f3cb3da",
+      "image": "https://f.nooncdn.com/p/pzsku/Z6E13958FE1C45D218A37Z/45/_/1775549728/40345fc7-293f-41ac-afcb-7ff7d457d4d3.jpg",
+      "title": "Galaxy A57 Dual SIM Awesome Navy 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a07|256",
+   "brand": "Samsung",
+   "model": "galaxy a07",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 14349,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70270744V/p/?o=b249f09d5d34be8e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZED8009CD9D34D40550F2Z/45/_/1772091170/98019420-8068-496f-816f-1b40f7c56b5c.jpg",
+      "title": "Galaxy A07 Dual SIM Black 8GB Ram 256GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Radio Talaat",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy a27|256",
+   "brand": "Samsung",
+   "model": "galaxy a27",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 21200,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-blue-8gb-ram-256gb-middle-east-version/N70379497V/p/?o=dc5e89ccb76c9c5b",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDA3DDF937145A52DFB08Z/45/_/1790850401/fdf75e61-b10b-4a46-ba6c-921b35858825.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Blue 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 21299,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z49575101B43A54F02FAEZ/45/_/1790850449/afdfcc8d-c9a0-4a96-8056-2b769958587b.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Black 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 21299,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-light-pink-8gb-ram-256gb-middle-east-version/N70379496V/p/?o=f5a85bc7a172240a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z407D3772870123970F73Z/45/_/1790850349/e2628f71-5d2f-417e-b534-f4ce606fc430.jpg",
+      "title": "Galaxy A27 Dual SIM 5G Light Pink 8GB RAM 256GB - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "noon",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Samsung|galaxy s25 ultra|256",
+   "brand": "Samsung",
+   "model": "galaxy s25 ultra",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 64999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s25-ultra-ai-dual-sim-titanium-black-12gb-ram-256gb-5g-middle-east-version/N70140491V/p/?o=f8c5b63ca52591bd",
+      "image": "https://f.nooncdn.com/p/pzsku/Z677AAA986D1AD5CDDF4AZ/45/_/1772091175/4d1d584a-6fbf-4808-9fed-f3d8b4f191d8.jpg",
+      "title": "Galaxy S25 Ultra AI Dual SIM Titanium Black 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 65999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/galaxy-s25-ultra-ai-dual-sim-titanium-silverblue-12gb-ram-256gb-5g-middle-east-version/N70140493V/p/?o=cfd973238f19378f",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC35F7B4BF6AB9477976EZ/45/_/1772091240/83a6a19c-3c9f-470c-8134-92f4fcd7c86d.jpg",
+      "title": "Galaxy S25 Ultra AI Dual SIM Titanium Silverblue 12GB RAM 256GB 5G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Ehab Group",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Infinix|hot 50|256",
+   "brand": "Infinix",
+   "model": "hot 50",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 16989,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/infinix-hot-50i-dual-sim-256gb-8-8gb-ram-4g-sage-green/N70187333V/p/?o=fe1ce1777afa50de",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF290869C3DBCC735875CZ/45/_/1779707681/2f76203b-d66b-4dfe-ad7d-bc3ece99a83a.jpg",
+      "title": "Infinix HOT 50i Dual SIM 256GB  8+8GB RAM 4G -Sage Green",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "K&M The Future Makers",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 18 pro|512",
+   "brand": "Apple",
+   "model": "iphone 18 pro",
+   "storage": 512,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 124166.7,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-18-pro-512-gb-esim-only-glacier-5g-with-facetime-international-version/N70434567V/p/?o=e2ddceda7e4b0b2b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z5412D0FBAA7CCAFB9000Z/45/_/1789046035/191cbc80-a3ac-4167-928e-2534c0e87b03.jpg",
+      "title": "iPhone 18 Pro 512 GB (eSIM only) Glacier 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 125428.65,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-18-pro-512-gb-esim-only-black-5g-with-facetime-international-version/N70432352V/p/?o=d5613eada0cad9be",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2F91D664322751C196F6Z/45/_/1789046038/5f0d8ff7-16d6-4624-8dc7-5c5a48d06be8.jpg",
+      "title": "iPhone 18 Pro 512 GB (eSIM only) Black  5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 17 pro max|512",
+   "brand": "Apple",
+   "model": "iphone 17 pro max",
+   "storage": 512,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 112222,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-pro-max-512-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211462V/p/?o=f5e060f9834c552f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z48E7E2C28D73C9DD48ECZ/45/_/1779094312/cc7c97bd-9b4f-447f-b20d-c34709e9ea29.jpg",
+      "title": "iPhone 17 Pro Max 512 GB (eSIM only) Deep Blue 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 15 pro|128",
+   "brand": "Apple",
+   "model": "iphone 15 pro",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 53600,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-pro-128gb-6r-single-blue-titanium-local-warranty-gold-grade-upgrade-refurbished/N70251528V/p/?o=d2318eed05899d9b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z690C5DFB8E4587BFB58DZ/45/_/1779094694/8a521e22-17bb-4734-8f6c-f867a1907cf4.jpg",
+      "title": "IPhone 15 Pro 128GB 6R Single Blue  Titanium , Local Warranty |Gold Grade | UPGRADE Refurbished",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "UPGRADE",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 57900,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-15-pro-128gb-6r-single-natural-titanium-local-warranty-platinum-grade-upgrade-refurbished/N70251529V/p/?o=d2b061e01c16952f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z262D19E8FA1ECA0D1E56Z/45/_/1779094878/59996beb-b268-41a4-8c9f-381c6990cd26.jpg",
+      "title": "IPhone 15 Pro 128GB 6R Single Natural Titanium, Local Warranty |Platinum Grade| UPGRADE Refurbished",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "UPGRADE",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 17|256",
+   "brand": "Apple",
+   "model": "iphone 17",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 70999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-black-5g-nano-sim-esim-with-facetime-middle-east-version/N70377904V/p/?o=a2641234de73eabf",
+      "image": "https://f.nooncdn.com/p/pzsku/Z9842B5D085DE6536065DZ/45/_/1781503036/d0f4f7f8-14c2-4778-bed9-1155f2569267.jpg",
+      "title": "iPhone 17 256GB Black 5G (Nano SIM + eSIM) With FaceTime - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "2K Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 72476.45,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/?o=f3ad926c9933786c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZD98BDEDEFEB3FFF9FD33Z/45/_/1779094073/567196b5-090b-477c-88d7-032e28081452.jpg",
+      "title": "iPhone 17 256GB (Nano SIM + eSIM) Sage 5G  With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 72769.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/?o=b25b1b8cf34ea65f",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA5DDC7198E0E85218265Z/45/_/1779094487/5c2e9914-4952-44e0-8a9f-ecff3ccd2be3.jpg",
+      "title": "iPhone 17 256GB (Nano SIM + eSIM) White 5G  With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 72999.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/?o=cfb61310709ca62b",
+      "image": "https://f.nooncdn.com/p/pzsku/Z83FF2D6F9F3D5BED88F5Z/45/_/1779094525/b43ec6b0-711c-4fb9-9dd4-abd58b2c0cf5.jpg",
+      "title": "iPhone 17 256GB (Nano SIM + eSIM) Black 5G  With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Paris store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 73729.15,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-esim-only-sage-5g-with-facetime-international-version/N70211664V/p/?o=f261b686e145320c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0B9880EAE53BBAD39F59Z/45/_/1779094516/e3a01ddf-0652-437c-a5df-8e606be59bd0.jpg",
+      "title": "iPhone 17 256GB (eSIM only) Sage 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 74229,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-nano-sim-esim-mist-blue-5g-with-facetime-international-version/N70211554V/p/?o=d1246f82842fd9ff",
+      "image": "https://f.nooncdn.com/p/pzsku/ZD67A51AEC752C4320CE4Z/45/_/1779094232/af08a7a1-6cfb-4a13-a1d4-7b0fcd8666e3.jpg",
+      "title": "iPhone 17 256GB (Nano SIM + eSIM) Mist Blue 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 75000,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/?o=baab610ca582805c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC6E5CE7D3F1CE19DD286Z/45/_/1779094506/4c66b1ca-1e08-4aba-b938-0a876a49a541.jpg",
+      "title": "iPhone 17 256GB (eSIM only) Lavender 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Abo Ali Stores",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 111999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/?o=b824f3601b5dd1fc",
+      "image": "https://f.nooncdn.com/p/pzsku/Z841A71E739CBF0A19402Z/45/_/1790066543/c3c9973e-35e3-4ffc-a5ea-a195ef2fbde7.jpg",
+      "title": "iPhone 17 256GB (eSIM only) Black 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Abo Ali Stores",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 111999,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-256gb-esim-only-white-5g-with-facetime-international-version/N70211670V/p/?o=fd6c6f9582347cfd",
+      "image": "https://f.nooncdn.com/p/pzsku/Z1C65B776020F597ECE31Z/45/_/1779094716/65913425-2491-4b1c-a632-baeb38b6004f.jpg",
+      "title": "iPhone 17 256GB (eSIM only) White 5G With FaceTime - International Version",
+      "version": "intl",
+      "versionLabel": "دولية",
+      "inStock": true,
+      "seller": "Abo Ali Stores",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Apple|iphone 17 pro max|256",
+   "brand": "Apple",
+   "model": "iphone 17 pro max",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 111998.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/iphone-17-pro-max-256-gb-deep-blue-5g-e-sim-only-middle-east-version/N70211546V/p/?o=d2b64596ac71d7ce",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC4D1FDE7A5704E1B73D0Z/45/_/1779094715/29167362-4ae1-4bc7-be98-9c4ce8985a72.jpg",
+      "title": "iPhone 17 Pro Max 256 GB Deep Blue 5G (E-sim only) - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Abo Ali Stores",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "OPPO|reno 15|256",
+   "brand": "OPPO",
+   "model": "reno 15",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 35410,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/oppo-reno15-dual-sim-256gb-12gb-ram-5g-twilight-blue/N70279529V/p/?o=fc5941bb7392dc7c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z48529D592F6E2F05CA1EZ/45/_/1780306554/bf15fd27-430d-45ba-a398-758537c10eb1.jpg",
+      "title": "Oppo Reno15 Dual SIM, 256GB, 12GB RAM, 5G - Twilight Blue",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Yalla Tager",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "POCO|poco c85|256",
+   "brand": "POCO",
+   "model": "poco c85",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 12095,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/poco-c85-dual-sim-black-8gb-ram-256gb-4g-global-version/N70197090V/p/?o=fa948ad3e1ae875c",
+      "image": "https://f.nooncdn.com/p/pzsku/Z01E7A42677B861490D65Z/45/_/1780466916/b8c71b47-216e-4368-813a-a8697e87146e.jpg",
+      "title": "POCO C85 Dual SIM Black 8GB RAM 256GB 4G - Global Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Al basha",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12665.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/poco-c85-dual-sim-purple-8gb-ram-256gb-4g-global-version/N70197079V/p/?o=e1aa06f3ffdd89af",
+      "image": "https://f.nooncdn.com/p/pzsku/Z47A1733D06DB7DD259D4Z/45/_/1780467182/1384aba0-536e-471e-a4b3-cd4b786a4c19.jpg",
+      "title": "POCO C85 Dual SIM Purple 8GB RAM 256GB 4G - Global Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12665.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/poco-c85-dual-sim-green-8gb-ram-256gb-4g-global-version/N70197086V/p/?o=bd14b5fdd9ffa8ed",
+      "image": "https://f.nooncdn.com/p/pzsku/Z30DE847FEBA72D20D330Z/45/_/1780467473/5799db3d-0cc7-4de7-a88a-2a8b7aefdf71.jpg",
+      "title": "POCO C85 Dual SIM Green 8GB RAM 256GB 4G - Global Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Redmi|redmi 15c|128",
+   "brand": "Redmi",
+   "model": "redmi 15c",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 12038.7,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/redmi-15c-dual-sim-midnight-black-6gb-ram-128gb-4g-middle-east-version/N70210282V/p/?o=dff91cf622d03b8c",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC80DBFB010A4CEFC2F9BZ/45/_/1780467335/24a24130-5643-4ceb-bdb5-2bfec8323085.jpg",
+      "title": "Redmi 15C Dual SIM Midnight Black 6GB RAM 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Dr.Mobile",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12040.95,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/redmi-15c-dual-sim-twilight-orange-6gb-ram-128gb-4g-middle-east-version/N70210288V/p/?o=c9c66b30d04f7c6e",
+      "image": "https://f.nooncdn.com/p/pzsku/ZD503C38DB9C360786AA7Z/45/_/1780467362/b161c2d0-c274-43ad-a9a1-4af0ceca00bb.jpg",
+      "title": "Redmi 15C Dual SIM Twilight Orange  6GB RAM 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12081.1,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/redmi-15c-dual-sim-moonlight-blue-6gb-ram-128gb-4g-middle-east-version/N70210284V/p/?o=f642010c6b5e4f3f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3461B84078D5F3F280FFZ/45/_/1780467081/8ba2cf87-0092-4f0f-9d31-6a767943b0f7.jpg",
+      "title": "Redmi 15C Dual SIM Moonlight Blue 6GB RAM 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 12081.1,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/redmi-15c-dual-sim-mint-green-6gb-ram-128gb-4g-middle-east-version/N70210283V/p/?o=a98c303a8fc8323f",
+      "image": "https://f.nooncdn.com/p/pzsku/Z5F4EC830BB4A4143A9DAZ/45/_/1780466889/f753db0c-e672-4d93-8326-412e700ff088.jpg",
+      "title": "Redmi 15C Dual SIM Mint Green 6GB RAM 128GB 4G - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "Redmi|redmi 17|128",
+   "brand": "Redmi",
+   "model": "redmi 17",
+   "storage": 128,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 14900,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/redmi-17-5g-dual-sim-4gb-ram-128gb-storage-deep-blue-global-version/N70398135V/p/?o=eac78215527742ca",
+      "image": "https://f.nooncdn.com/p/pzsku/ZEBEEFC6E0B286BCCB56AZ/45/_/1785131671/b2a207d5-7dc5-4679-9dec-fd0c84f8553e.jpg",
+      "title": "Redmi 17 5G Dual SIM – 4GB RAM, 128GB Storage, Deep Blue - Global Version",
+      "version": "std",
+      "versionLabel": "غير محددة",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "TECNO|spark 40|256",
+   "brand": "TECNO",
+   "model": "spark 40",
+   "storage": 256,
+   "offers": {
+    "noon": [
+     {
+      "store": "noon",
+      "price": 14000,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/tecno-spark-40-pro-dual-sim-8gb-ram-256gb-lake-blue-middle-east-version/N70371738V/p/?o=cef42f5863d02c5a",
+      "image": "https://f.nooncdn.com/p/pzsku/Z62899CB4FF36D3C9837FZ/45/_/1779179146/a5811f3d-f085-4538-98b6-83e11d6fbb46.jpg",
+      "title": "Tecno Spark 40 Pro Dual Sim 8GB RAM 256GB Lake Blue-Middle east version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 14050,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/tecno-spark-40-pro-8gb-ram-256gb-moon-titanium-middle-east-version/N70371740V/p/?o=c0af6e58f200a37b",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC5547D0CCF24CE4FD8E9Z/45/_/1779179251/5d09d1c2-2eee-40a7-b0ea-8013f454be12.jpg",
+      "title": "Tecno Spark 40 Pro 8GB RAM - 256GB - Moon Titanium - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     },
+     {
+      "store": "noon",
+      "price": 14125,
+      "currency": "EGP",
+      "url": "https://www.noon.com/en-eg/tecno-spark-40-pro-dual-sim-8gb-ram-256gb-ink-black-middle-east-version/N70372295V/p/?o=a01acf12fb9021de",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF9255ABD155C9145AB04Z/45/_/1779344702/36aa0ea5-7774-4878-9bbb-e099eb4528f2.jpg",
+      "title": "Tecno Spark 40 Pro Dual Sim 8GB RAM 256GB Ink Black - Middle East Version",
+      "version": "me",
+      "versionLabel": "شرق أوسط",
+      "inStock": true,
+      "seller": "Zoony Store",
+      "readAt": "2026-12-12T09:42:58.384Z"
+     }
+    ]
+   }
+  }
+ ]
+}
