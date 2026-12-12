@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "qarenly-bot"
           git config user.email "bot@qarenly.local"
-          git add -A data dist
+          git add -A
           git diff --staged --quiet || git commit -m "refresh prices $(date -u +%FT%TZ)"
           git push
