@@ -12,12 +12,15 @@ const products=cat.products.map(p=>{
   for(const [store,list] of Object.entries(p.offers)){
     for(const o of list){ if(!(o.price>2000 && o.price<5e6)) continue; offers.push({...o,store,storeAr:STORES[store]?.ar||store}); }
   }
+  const gone=offers.filter(o=>o.inStock===false);
+  const live=offers.filter(o=>o.inStock!==false);
+  offers.length=0; offers.push(...live);
   const byVersion={};
   for(const o of offers){ (byVersion[o.versionLabel] ||= []).push(o); }
   for(const k of Object.keys(byVersion)) byVersion[k].sort((a,b)=>a.price-b.price);
   const cheapest=offers.slice().sort((a,b)=>a.price-b.price)[0];
   const stores=[...new Set(offers.map(o=>o.store))];
-  return {...p,id:slug(`${p.brand}-${p.model}-${p.storage}`),offers,byVersion,cheapest,stores,
+  return {...p,gone,id:slug(`${p.brand}-${p.model}-${p.storage}`),offers,byVersion,cheapest,stores,
     nameAr:`${AR_BRAND[p.brand]||p.brand} ${(p.brand==='Apple'?p.model.replace(/^iphone\s*/i,''):p.model).replace(/\b\w/g,c=>c.toUpperCase())} · ${p.storage} جيجا`.replace(/\s+/g,' '),
     brandAr:AR_BRAND[p.brand]||p.brand};
 }).filter(p=>p.offers.length).sort((a,b)=>b.stores.length-a.stores.length || a.cheapest.price-b.cheapest.price);
@@ -222,6 +225,7 @@ for(const p of products){
        <div class="offers">${rowsHtml}</div>
        ${restHtml}
        <div class="note">${p.stores.length<2?'الموديل ده بنقراه من متجر واحد بس دلوقتي، فمفيش مقارنة حقيقية هنا — السعر معروض بتاريخه ومش بنقول إنه «أفضل عرض».':'كل سطر فوق هو أرخص عرض في متجره. العروض اللي تحتها بقت في «باقي العروض» عشان الألوان والإعلانات المتكررة مش تعمل دوشة.'}${vers.length>1?' النسخ المختلفة (شرق أوسط / دولية) متقارنةش مع بعضها كأنها نفس المنتج، والضمان بيختلف بينها.':''}</div>
+       ${p.gone&&p.gone.length?`<div class="note">مش لاقيينه دلوقتي على: ${[...new Set(p.gone.map(o=>STORES[o.store]?.ar||o.store))].join('، ')} — الإعلان اتشال أو خلص من المتجر، فمش بنعرض سعره القديم.</div>`:''}
        <div class="meta">الأسعار مأخوذة من صفحات المنتج على المتاجر وقت القراءة، وممكن تتغير في أي وقت. الشراء بيتم على موقع المتجر.</div>
      </div>
    </div></div></section>
