@@ -17,6 +17,10 @@ jobs:
         env:
           APISH_KEY: ${{ secrets.APISH_KEY }}
         run: node scripts/refresh.mjs
+      - name: Live search queue
+        env:
+          APISH_KEY: ${{ secrets.APISH_KEY }}
+        run: node scripts/requests.mjs
       - name: Build site
         run: node scripts/build.mjs
       - name: Commit
