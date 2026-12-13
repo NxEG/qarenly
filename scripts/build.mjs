@@ -236,8 +236,8 @@ for(const p of products){
     const gap=o.price-refPrice;
     return `<div class="offer ${isBest?'best':''} ${small?'small':''}">
       <span class="st s-${o.store}">${STORES[o.store]?.ar||o.store}</span>
-      <div class="mid"><div class="pr">${o.price.toLocaleString('ar-EG')} <small>جنيه</small> ${isBest?'<span class="best-badge">أفضل عرض</span>':''}</div>
-      <div class="ttl">${o.title}</div></div>
+      <div class="mid"><div class="pr">${o.price.toLocaleString('ar-EG')} <small>جنيه</small> ${isBest?'<span class="best-badge">أفضل عرض</span>':''}${(Date.now()-Date.parse(o.readAt)>3*864e5)?'<span class="tag" style="background:#FEF2F2;color:#B91C1C">سعر قديم</span>':''}</div>
+      <div class="ttl">${o.title}</div><div class="vtag">آخر قراءة: ${fmt(new Date(o.readAt))}</div></div>
       ${gap>0?`<span class="gap">+${gap.toLocaleString('ar-EG')} جنيه</span>`:''}
       <a class="go" href="${o.url}" target="_blank" rel="noopener nofollow sponsored">اذهب للمتجر</a>
     </div>`;};
