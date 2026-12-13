@@ -1,36 +1,49 @@
 import fs from 'node:fs/promises';
 const KEY=process.env.APISH_KEY;
 if(!KEY){console.error('missing APISH_KEY');process.exit(1);}
+const mode=process.argv[2]==='full'?'full':'daily';
 const cat=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
-const STORE_BASE={noon:'https://api.api.sh/noon/v1/search',jumia:'https://api.api.sh/jumia/v1/search',amazon:'https://api.api.sh/amazon/v1/search'};
-const q=(p)=>{const b={Apple:'apple iphone',Samsung:'samsung galaxy',Redmi:'redmi',POCO:'poco',OPPO:'oppo',realme:'realme',Infinix:'infinix',HONOR:'honor',TECNO:'tecno'}[p.brand]||p.brand;
-  return `${b} ${p.model.replace(/^(iphone|galaxy)\s*/i,'')} ${p.storage}gb`.replace(/\s+/g,' ');};
-const now=new Date().toISOString();
-let credits=0, updated=0, dropped=0;
-// rotate: multi-store products daily; single-store ones on a weekly slice
-const multi=cat.products.filter(p=>Object.keys(p.offers).length>1);
-const single=cat.products.filter(p=>Object.keys(p.offers).length===1);
+const BASE={noon:'https://api.api.sh/noon/v1/search',jumia:'https://api.api.sh/jumia/v1/search',amazon:'https://api.api.sh/amazon/v1/search'};
+const BRAND_Q={Apple:'iphone',Samsung:'samsung galaxy',Redmi:'redmi',POCO:'poco',OPPO:'oppo',realme:'realme',Infinix:'infinix',HONOR:'honor',TECNO:'tecno'};
+const norm=u=>(u||'').split('?')[0].replace(/\/$/,'').toLowerCase();
+// index every offer by its url
+const byUrl=new Map();
+for(const p of cat.products) for(const [store,list] of Object.entries(p.offers)) for(const o of list) byUrl.set(norm(o.url),{p,o,store});
+const multiBrands=new Set(cat.products.filter(p=>Object.keys(p.offers).length>1).map(p=>p.brand));
+const allBrands=new Set(cat.products.map(p=>p.brand));
+const longTailBrands=[...allBrands].filter(b=>!multiBrands.has(b));
+// daily: brands that hold multi-store products + one rotating long-tail brand; full: everything
 const dow=new Date().getUTCDay();
-const slice=single.filter((_,i)=>i%7===dow%7).slice(0,6);
-for(const p of [...multi,...slice]){
-  for(const [store,list] of Object.entries(p.offers)){
-    const o=list[0]; if(!STORE_BASE[store]) continue;
-    const url=`${STORE_BASE[store]}?q=${encodeURIComponent(q(p))}&country=eg&limit=40`+(store==='amazon'?'&domain=amazon.eg':'');
+const brands = mode==='full' ? [...allBrands]
+  : [...multiBrands, ...(longTailBrands.length?[longTailBrands[dow%longTailBrands.length]]:[])];
+const now=new Date().toISOString();
+let credits=0, seen=0, updated=0, changed=0;
+const touched=new Set(); const swept=new Set();
+for(const store of Object.keys(BASE)){
+  for(const brand of brands){
+    const q=BRAND_Q[brand]||brand;
+    const url=`${BASE[store]}?q=${encodeURIComponent(q)}&country=eg&limit=40`+(store==='amazon'?'&domain=amazon.eg':'');
     try{
+      swept.add(store+'|'+brand);
       const r=await fetch(url,{headers:{'x-api-key':KEY}}); credits++;
+      if(!r.ok){ console.error('http',store,brand,r.status); continue; }
       const j=await r.json();
-      const norm=u=>(u||'').split('?')[0].replace(/\/$/,'');
-      const hit=(j.products||[]).find(x=>norm(x.url||x.link)===norm(o.url));
-      if(hit){
-        const price=typeof hit.price==='number'?hit.price:parseFloat(String(hit.price||'').replace(/[^0-9.]/g,''));
-        if(price>3000){o.price=price;o.readAt=now;updated++;
-          if(hit.in_stock===false||hit.buyable===false){o.inStock=false;} else {o.inStock=true;}
-        }
-      } else { dropped++; o.inStock=false; o.readAt=now; }
-    }catch(e){ console.error('fetch failed',store,p.model,e.message); }
-    await new Promise(r=>setTimeout(r,350));
+      for(const item of (j.products||[])){
+        const key=norm(item.url||item.link);
+        const hit=byUrl.get(key); if(!hit) continue;
+        const price=typeof item.price==='number'?item.price:parseFloat(String(item.price||'').replace(/[^0-9.]/g,''));
+        if(!(price>3000)) continue;
+        seen++;
+        if(Math.abs(price-hit.o.price)>0.5){ hit.o.prevPrice=hit.o.price; hit.o.price=price; hit.o.changedAt=now; changed++; }
+        hit.o.readAt=now;
+        hit.o.inStock=!(item.in_stock===false||item.buyable===false);
+        updated++; touched.add(hit);
+      }
+    }catch(e){ console.error('fail',store,brand,e.message); }
+    await new Promise(r=>setTimeout(r,250));
   }
 }
-cat.builtAt=now; cat.refreshedAt=now; cat.lastRunCredits=credits;
+// absence in a sweep never delists an offer: the readAt timestamp is what tells the user how old a price is
+cat.builtAt=now; cat.refreshedAt=now; cat.lastRunCredits=credits; cat.lastMode=mode;
 await fs.writeFile('data/catalog.json',JSON.stringify(cat,null,1));
-console.log(JSON.stringify({credits,updated,dropped,products:multi.length+slice.length}));
+console.log(JSON.stringify({mode,brands:brands.length,calls:credits,seen,updated,changed}));
