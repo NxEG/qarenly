@@ -124,7 +124,7 @@ const head=(title,desc,extra='',base='')=>`<!doctype html><html lang="ar" dir="r
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${base}assets/site.css">${extra}</head><body>`;
+<link rel="stylesheet" href="${base}assets/site.css"><script src="${base}assets/config.js"></script>${extra}</head><body>`;
 const nav=(base='')=>`<header class="site"><div class="wrap nav"><a class="logo" href="${base}index.html"><span class="mark">ق</span>قارنلي</a>
 <span class="sp"></span><span class="pill">آخر تحديث: <b>${fmt(readAt)}</b></span></div></header>`;
 
@@ -144,7 +144,9 @@ const idx=head('قارنلي — أسعار الموبايلات من نون و�
 <div class="grid" id="grid">${products.map(p=>cardHtml(p)).join('')}</div>
 <div class="empty" id="none" style="display:none"><h3>مش عندنا المنتج ده</h3>
 <p>مفيش نتايج مطابقة في الكتالوج الحالي (${products.length} موديل). اضغط الزرار وهنبعت الطلب لطابور البحث، والدورة الجاية تقراه من المتاجر وتنشر النتيجة بوقتها.</p>
-<a class="btn" id="reqBtn" href="mailto:titotarek909050@gmail.com?subject=%5Bqarenly%5D%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AD%D8%AB&body=%D8%A7%D9%83%D8%AA%D8%A8%20%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%20%D9%87%D9%86%D8%A7">اطلب بحث عن المنتج ده</a></div>
+<div style="margin-top:14px"><button class="btn" id="liveBtn" type="button" style="border:0;cursor:pointer">ابحث الآن في المتاجر</button>
+<a class="btn" id="reqBtn" style="background:#fff;color:var(--ink);border:1px solid var(--line)" href="mailto:titotarek909050@gmail.com?subject=%5Bqarenly%5D%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AD%D8%AB&body=%D8%A7%D9%83%D8%AA%D8%A8%20%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%20%D9%87%D9%86%D8%A7">أو اطلب بحث في الدورة الجاية</a></div>
+<div id="liveOut" style="margin-top:16px"></div></div>
 <p class="meta">عدد الموديلات: ${products.length} · المتاجر: ${stores.map(s=>STORES[s].ar).join(' · ')} · آخر قراءة للأسعار: ${fmt(readAt)}</p>
 </div></section>
 <footer class="site"><div class="wrap row"><span>قارنلي — مقارنة أسعار، مش متجر. الشراء بيتم على موقع المتجر.</span><span>الأسعار بالجنيه المصري كما تظهر على المتجر وقت القراءة.</span></div></footer>
@@ -187,6 +189,31 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
   render();
 }));
 render();
+const liveBtn=document.getElementById('liveBtn'), liveOut=document.getElementById('liveOut');
+const API=(window.QARENLY_API||'').trim();
+if(!API){ liveBtn.style.display='none'; }
+liveBtn.addEventListener('click',async()=>{
+  const q=document.getElementById('q').value.trim(); if(!q) return;
+  liveBtn.disabled=true; liveBtn.textContent='بنقرأ من المتاجر…';
+  const t0=Date.now();
+  try{
+    const r=await fetch(API+'/?q='+encodeURIComponent(q),{headers:{'accept':'application/json'}});
+    if(!r.ok) throw new Error('http '+r.status);
+    const j=await r.json();
+    const ms=j.ms||(Date.now()-t0);
+    if(!j.groups||!j.groups.length){
+      liveOut.innerHTML='<div class="empty"><h3>ملقيناش المنتج ده في المتاجر التلاتة</h3><p>بحثنا دلوقتي وملقيناش موبايل مطابق لاسم «'+q+'». مش بنعرض سعر مش مقروء.</p></div>';
+    } else {
+      liveOut.innerHTML='<p class="meta">قرأناه الآن من المتاجر · '+ms.toLocaleString('ar-EG')+' مللي ثانية · '+new Date(j.readAt).toLocaleTimeString('ar-EG')+'</p>'+
+        j.groups.map(g=>'<div class="verhead">النسخة: <b>'+g.version+'</b> <span class="tag">'+g.results.length+' متجر</span></div><div class="offers">'+
+          g.results.map((o,i)=>'<div class="offer '+(i===0&&g.results.length>1?'best':'')+'"><span class="st s-'+o.store+'">'+o.storeLabel+'</span>'+
+            '<div class="mid"><div class="pr">'+o.price.toLocaleString('ar-EG')+' <small>جنيه</small></div><div class="ttl">'+o.title+'</div></div>'+
+            '<a class="go" href="'+o.url+'" target="_blank" rel="noopener nofollow">اذهب للمتجر</a></div>').join('')+'</div>').join('');
+    }
+  }catch(e){
+    liveOut.innerHTML='<div class="note">البحث اللحظي مش متاح دلوقتي، استخدم زرار «اطلب بحث في الدورة الجاية» وهنقراه وننشره.</div>';
+  }finally{ liveBtn.disabled=false; liveBtn.textContent='ابحث الآن في المتاجر'; }
+});
 </script></body></html>`;
 await fs.writeFile('index.html',idx);
 await fs.writeFile('assets/site.css',css);
