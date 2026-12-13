@@ -1,0 +1,6 @@
+name = "qarenly"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+# free plan: 100,000 requests/day, no card required
+# secret: APISH_KEY (set with: npx wrangler secret put APISH_KEY, or the dashboard editor)
+# optional KV for 30-min cache + rate limiting: bind as QARENLY_KV
