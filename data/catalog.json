@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-12T10:06:09.873Z",
+ "builtAt": "2026-12-13T10:58:16.078Z",
  "stats": {
   "seen": 2076,
   "acc": 100,
@@ -30,7 +30,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "amazon",
@@ -71,7 +71,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -159,7 +159,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "amazon",
@@ -187,7 +187,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "jumia",
@@ -514,7 +514,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": false,
       "seller": "XPRS",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -602,7 +602,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "jumia": [
@@ -617,7 +617,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "jumia",
@@ -645,7 +645,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Dubai Phone Authorized seller",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -681,7 +681,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -696,7 +696,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -732,7 +732,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "jumia": [
@@ -747,7 +747,7 @@
       "versionLabel": "غير محددة",
       "inStock": false,
       "seller": null,
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "jumia",
@@ -775,7 +775,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -822,9 +822,9 @@
       "title": "XIAOMI Redmi Note 15 5G Smartphone (12+512 GB) – Ultra-thin design, IP66 water protection, 108 MP camera, 6.77\" FHD+ display, Black,18 Months Local Warranty",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ]
    }
@@ -893,7 +893,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -908,7 +908,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -957,7 +957,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -972,7 +972,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -1107,7 +1107,7 @@
     "amazon": [
      {
       "store": "amazon",
-      "price": 39850,
+      "price": 39839,
       "currency": "EGP",
       "url": "https://www.amazon.eg/dp/B0HHNYVPRH",
       "image": "https://m.media-amazon.com/images/I/31kN1i3X9QL._AC_UL320_.jpg",
@@ -1116,7 +1116,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -1131,7 +1131,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -1206,13 +1206,13 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
      {
       "store": "noon",
-      "price": 17200,
+      "price": 17100,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-blue-6gb-ram-128gb-middle-east-version/N70379500V/p/?o=dc4f97444de9057c",
       "image": "https://f.nooncdn.com/p/pzsku/Z7D2EB9DD4BDC00065926Z/45/_/1781872532/8660f20c-4e46-45ae-88e4-07d1182d4426.jpg",
@@ -1221,7 +1221,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "K&M The Future Makers",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -1319,7 +1319,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -1334,7 +1334,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ]
    }
@@ -1348,16 +1348,16 @@
     "amazon": [
      {
       "store": "amazon",
-      "price": 20499,
+      "price": 19999,
       "currency": "EGP",
       "url": "https://www.amazon.eg/dp/B0DNMLZBW9",
       "image": "https://m.media-amazon.com/images/I/71+d4rChCCL._AC_UL320_.jpg",
       "title": "Galaxy M55 5G, Android Smartphone, Dual SIM Mobile Phone, 8GB RAM, 256GB Storage, Denim Black 1 Year Warranty/China Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ]
    }
@@ -1380,7 +1380,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ],
     "noon": [
@@ -1395,7 +1395,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -1457,7 +1457,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "jumia",
@@ -1680,7 +1680,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "2K Mobile",
-      "readAt": "2026-12-12T10:06:09.873Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -2300,7 +2300,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 21400,
+      "price": 22499.95,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a37-dual-sim-awesome-charcoal-8gb-ram-128gb-5g-middle-east-version/N70320352V/p/?o=e98e836845f5001f",
       "image": "https://f.nooncdn.com/p/pzsku/Z386609FA03E5D6A6FE49Z/45/_/1775549730/3427d57c-8651-4a0a-b19b-a07766d95867.jpg",
@@ -2309,7 +2309,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "K&M The Future Makers",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -2704,7 +2704,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Ehab Group",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      },
      {
       "store": "noon",
@@ -2999,7 +2999,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 35410,
+      "price": 36500,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/oppo-reno15-dual-sim-256gb-12gb-ram-5g-twilight-blue/N70279529V/p/?o=fc5941bb7392dc7c",
       "image": "https://f.nooncdn.com/p/pzsku/Z48529D592F6E2F05CA1EZ/45/_/1780306554/bf15fd27-430d-45ba-a398-758537c10eb1.jpg",
@@ -3008,7 +3008,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Yalla Tager",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-13T10:58:16.078Z"
      }
     ]
    }
@@ -3197,6 +3197,6 @@
    }
   }
  ],
- "refreshedAt": "2026-12-12T10:06:09.873Z",
- "lastRunCredits": 31
+ "refreshedAt": "2026-12-13T10:58:16.078Z",
+ "lastRunCredits": 32
 }
