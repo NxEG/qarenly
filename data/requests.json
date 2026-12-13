@@ -3,8 +3,12 @@
   {
    "query": "ريلمي نوت 60",
    "requestedAt": "2026-12-13T10:58:00.000Z",
-   "status": "pending",
-   "from": "اختبار داخلي"
+   "status": "done",
+   "from": "اختبار داخلي",
+   "respondedAt": "2026-12-13T11:03:40.921Z",
+   "pageId": "live-ريلمي-نوت-60",
+   "ms": 6982,
+   "rows": 2
   }
  ]
 }
