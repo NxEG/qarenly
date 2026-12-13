@@ -1,8 +1,10 @@
 import fs from 'node:fs/promises';
 const KEY=process.env.APISH_KEY;
 if(!KEY){console.error('missing APISH_KEY');process.exit(1);}
-const mode=process.argv[2]==='full'?'full':'daily';
+const forced=process.argv[2];
 const cat=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
+const sinceFull=cat.runsSinceFull||0;
+const mode = forced==='full' ? 'full' : forced==='daily' ? 'daily' : (sinceFull>=9 ? 'full' : 'daily');
 const BASE={noon:'https://api.api.sh/noon/v1/search',jumia:'https://api.api.sh/jumia/v1/search',amazon:'https://api.api.sh/amazon/v1/search'};
 const BRAND_Q={Apple:'iphone',Samsung:'samsung galaxy',Redmi:'redmi',POCO:'poco',OPPO:'oppo',realme:'realme',Infinix:'infinix',HONOR:'honor',TECNO:'tecno'};
 const norm=u=>(u||'').split('?')[0].replace(/\/$/,'').toLowerCase();
@@ -44,6 +46,7 @@ for(const store of Object.keys(BASE)){
   }
 }
 // absence in a sweep never delists an offer: the readAt timestamp is what tells the user how old a price is
+cat.runsSinceFull = mode==='full' ? 0 : sinceFull+1;
 cat.builtAt=now; cat.refreshedAt=now; cat.lastRunCredits=credits; cat.lastMode=mode;
 await fs.writeFile('data/catalog.json',JSON.stringify(cat,null,1));
 console.log(JSON.stringify({mode,brands:brands.length,calls:credits,seen,updated,changed}));
