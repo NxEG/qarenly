@@ -143,7 +143,8 @@ const idx=head('قارنلي — أسعار الموبايلات من نون و�
 </div>
 <div class="grid" id="grid">${products.map(p=>cardHtml(p)).join('')}</div>
 <div class="empty" id="none" style="display:none"><h3>مش عندنا المنتج ده</h3>
-<p>مفيش نتايج مطابقة في الكتالوج الحالي (${products.length} موديل). البحث الفوري في المتاجر هيشتغل من هنا، وبنعرض السعر بس لما نقراه من مصدره.</p></div>
+<p>مفيش نتايج مطابقة في الكتالوج الحالي (${products.length} موديل). اضغط الزرار وهنبعت الطلب لطابور البحث، والدورة الجاية تقراه من المتاجر وتنشر النتيجة بوقتها.</p>
+<a class="btn" id="reqBtn" href="mailto:titotarek909050@gmail.com?subject=%5Bqarenly%5D%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AD%D8%AB&body=%D8%A7%D9%83%D8%AA%D8%A8%20%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%20%D9%87%D9%86%D8%A7">اطلب بحث عن المنتج ده</a></div>
 <p class="meta">عدد الموديلات: ${products.length} · المتاجر: ${stores.map(s=>STORES[s].ar).join(' · ')} · آخر قراءة للأسعار: ${fmt(readAt)}</p>
 </div></section>
 <footer class="site"><div class="wrap row"><span>قارنلي — مقارنة أسعار، مش متجر. الشراء بيتم على موقع المتجر.</span><span>الأسعار بالجنيه المصري كما تظهر على المتجر وقت القراءة.</span></div></footer>
@@ -194,24 +195,32 @@ await fs.writeFile('assets/site.css',css);
 await fs.mkdir('p',{recursive:true});
 for(const p of products){
   const all=p.offers.slice().sort((a,b)=>a.price-b.price);
-  const byStore={};
-  for(const o of all){ if(!byStore[o.store]) byStore[o.store]=o; }
-  const perStore=Object.values(byStore).sort((a,b)=>a.price-b.price);
-  const best=perStore[0];
-  const picked=new Set(perStore.map(o=>o.url));
-  const rest=all.filter(o=>!picked.has(o.url));
+  const best=all[0];
   const vers=[...new Set(all.map(o=>o.versionLabel))];
-  const row=(o,isBest,small)=>{
-    const gap=o.price-best.price;
+  // one section per version class: never rank an international unit against a Middle East one
+  const sections=vers.map(v=>{
+    const list=all.filter(o=>o.versionLabel===v);
+    const perStore={};
+    for(const o of list) if(!perStore[o.store]) perStore[o.store]=o;
+    const rows=Object.values(perStore).sort((a,b)=>a.price-b.price);
+    return {v,list,rows,min:rows[0].price,nStores:rows.length};
+  }).sort((a,b)=>a.min-b.min);
+  const row=(o,isBest,small,refPrice)=>{
+    const gap=o.price-refPrice;
     return `<div class="offer ${isBest?'best':''} ${small?'small':''}">
       <span class="st s-${o.store}">${STORES[o.store]?.ar||o.store}</span>
-      <div class="mid"><div class="pr">${o.price.toLocaleString('ar-EG')} <small>جنيه</small> ${isBest&&perStore.length>1?'<span class="best-badge">أفضل عرض</span>':''}</div>
-      <div class="ttl">${o.title}</div><div class="vtag">${o.versionLabel}</div></div>
+      <div class="mid"><div class="pr">${o.price.toLocaleString('ar-EG')} <small>جنيه</small> ${isBest?'<span class="best-badge">أفضل عرض</span>':''}</div>
+      <div class="ttl">${o.title}</div></div>
       ${gap>0?`<span class="gap">+${gap.toLocaleString('ar-EG')} جنيه</span>`:''}
       <a class="go" href="${o.url}" target="_blank" rel="noopener nofollow sponsored">اذهب للمتجر</a>
     </div>`;};
-  const rowsHtml=perStore.map(o=>row(o,o===best,false)).join('');
-  const restHtml=rest.length?`<details class="more"><summary>باقي العروض (${rest.length})</summary><div class="offers">${rest.slice(0,60).map(o=>row(o,false,true)).join('')}</div></details>`:'';
+  const sectionsHtml=sections.map(sec=>{
+    const picked=new Set(sec.rows.map(o=>o.url));
+    const rest=sec.list.filter(o=>!picked.has(o.url));
+    return `<div class="verhead">النسخة: <b>${sec.v}</b> <span class="tag">${sec.rows.length} ${sec.rows.length>1?'متاجر':'متجر'}</span>${sec.nStores<2?'<span class="tag">مفيش بديل مقارن في النسخة دي</span>':''}</div>
+    <div class="offers">${sec.rows.map((o,i)=>row(o,i===0&&sec.nStores>1,false,sec.min)).join('')}</div>
+    ${rest.length?`<details class="more"><summary>باقي عروض النسخة دي (${rest.length})</summary><div class="offers">${rest.slice(0,40).map(o=>row(o,false,true,sec.min)).join('')}</div></details>`:''}`;
+  }).join('');
   const page=head(`${p.nameAr} — مقارنة أسعار | قارنلي`,`سعر ${p.nameAr} في نون وجوميا وأمازون مصر، مع تاريخ قراءة كل سعر وفرق السعر بين المتاجر.`,'','../')
    +nav('../')+`<section class="body"><div class="wrap">
    <div class="crumbs"><a href="../index.html">الرئيسية</a> / ${p.brandAr} / ${p.nameAr}</div>
@@ -222,10 +231,8 @@ for(const p of products){
        <div class="tags"><span class="tag">${p.storage} جيجا</span><span class="tag">${p.stores.length} ${p.stores.length>1?'متاجر':'متجر واحد'}</span>${vers.length>1?`<span class="tag v">${vers.length} نسخ مختلفة</span>`:`<span class="tag v">${vers[0]}</span>`}</div>
        <div class="price" style="margin-top:12px"><b>${best.price.toLocaleString('ar-EG')}</b><span>جنيه — أرخص سعر (${STORES[best.store]?.ar||best.store} · ${best.versionLabel})</span></div>
        <div class="meta">آخر قراءة للسعر: ${fmt(new Date(best.readAt))}</div>
-       <div class="verhead">${perStore.length>1?'أرخص عرض في كل متجر':'المتجر الوحيد اللي بنقرأ منه'}</div>
-       <div class="offers">${rowsHtml}</div>
-       ${restHtml}
-       <div class="note">${p.stores.length<2?'الموديل ده بنقراه من متجر واحد بس دلوقتي، فمفيش مقارنة حقيقية هنا — السعر معروض بتاريخه ومش بنقول إنه «أفضل عرض».':'كل سطر فوق هو أرخص عرض في متجره. العروض اللي تحتها بقت في «باقي العروض» عشان الألوان والإعلانات المتكررة مش تعمل دوشة.'}${vers.length>1?' النسخ المختلفة (شرق أوسط / دولية) متقارنةش مع بعضها كأنها نفس المنتج، والضمان بيختلف بينها.':''}</div>
+       ${sectionsHtml}
+       <div class="note">كل نسخة ليها مقارنتها لوحدها: بنقارن أرخص عرض لكل متجر جوّه نفس النسخة، ومش بنحط نسخة دولية قصاد نسخة شرق أوسط في نفس الترتيب.${p.stores.length<2?' والموديل ده متاح في متجر واحد دلوقتي، فمفيش مقارنة حقيقية فيه.':''}</div>
        ${p.gone&&p.gone.length?`<div class="note">مش لاقيينه دلوقتي على: ${[...new Set(p.gone.map(o=>STORES[o.store]?.ar||o.store))].join('، ')} — الإعلان اتشال أو خلص من المتجر، فمش بنعرض سعره القديم.</div>`:''}
        <div class="meta">الأسعار مأخوذة من صفحات المنتج على المتاجر وقت القراءة، وممكن تتغير في أي وقت. الشراء بيتم على موقع المتجر.</div>
      </div>
