@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-13T17:49:52.646Z",
+ "builtAt": "2026-12-14T03:22:36.047Z",
  "stats": {
   "seen": 2076,
   "acc": 100,
@@ -30,20 +30,22 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "amazon",
-      "price": 16699,
+      "price": 16690,
       "currency": "EGP",
       "url": "https://www.amazon.eg/dp/B0FNCZKDS2",
       "image": "https://m.media-amazon.com/images/I/61Ni-LageEL._AC_UL320_.jpg",
       "title": "Galaxy A17 LTE, Android Smartphone, 256GB Storage, 8GB RAM, Black, 6x OS Upgrades, Large Display, 50MP OIS Camera- 1 Year Warranty/Local Version",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 16699,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "amazon",
@@ -71,11 +73,11 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 16699,
+      "price": 16690,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?o=e7400e61206245aa",
       "image": "https://f.nooncdn.com/p/pzsku/ZC23004F18866BE534A7CZ/45/_/1772091159/8bc2da34-2ffd-41e2-95d5-07bf76987f9b.jpg",
@@ -84,11 +86,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 16699,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 16815,
+      "price": 16699,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=aa8c7a4a6b430d8b",
       "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg",
@@ -97,9 +101,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z",
-      "prevPrice": 16699,
-      "changedAt": "2026-12-13T11:18:24.314Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 16815,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -112,7 +116,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -138,7 +142,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -161,7 +165,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "amazon",
@@ -174,7 +178,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "jumia": [
@@ -232,7 +236,7 @@
      },
      {
       "store": "jumia",
-      "price": 61200,
+      "price": 61169,
       "currency": "EGP",
       "url": "https://www.jumia.com.eg/apple-iphone-16-single-sim-128gb8gb-black-2years-warranty-by-abm-134538508.html",
       "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/80/5835431/1.jpg?0852",
@@ -241,7 +245,9 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 61200,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -254,7 +260,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -310,7 +316,7 @@
      },
      {
       "store": "jumia",
-      "price": 62369,
+      "price": 61169,
       "currency": "EGP",
       "url": "https://www.jumia.com.eg/apple-iphone-16-128gb-ultramarine-134356881.html",
       "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/18/8653431/1.jpg?3911",
@@ -319,7 +325,9 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 62369,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -345,7 +353,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -410,7 +418,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -604,7 +612,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "jumia": [
@@ -683,7 +691,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "noon": [
@@ -698,7 +706,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -762,7 +770,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "noon": [
@@ -826,7 +834,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -847,9 +855,9 @@
       "title": "HONOR X6c 6GB RAM 256GB Storage, 50MP AI Camera, MediaTek Helio Midnight Black |1 year manufacturer warranty",
       "version": "std",
       "versionLabel": "غير محددة",
-      "inStock": false,
+      "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -886,7 +894,7 @@
     "amazon": [
      {
       "store": "amazon",
-      "price": 11850,
+      "price": 12000,
       "currency": "EGP",
       "url": "https://www.amazon.eg/dp/B0DM1S54MZ",
       "image": "https://m.media-amazon.com/images/I/61Lp1UcxeLL._AC_UL320_.jpg",
@@ -895,7 +903,9 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 11850,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "noon": [
@@ -910,7 +920,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T11:12:29.427Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -927,7 +937,7 @@
      },
      {
       "store": "noon",
-      "price": 11791.95,
+      "price": 11499,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a16-4g-dual-sim-gray-4gb-ram-128gb-middle-east-version/N70126886V/p/?o=f523943d8f3c28db",
       "image": "https://f.nooncdn.com/p/pzsku/ZA70771B2E1B683BFC288Z/45/_/1772092592/18acdbe2-dacf-4492-9f52-ed0cc63dacc6.jpg",
@@ -936,9 +946,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Dr.Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z",
-      "prevPrice": 11644.95,
-      "changedAt": "2026-12-13T11:18:24.314Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 11791.95,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -961,7 +971,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ],
     "noon": [
@@ -1038,7 +1048,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -1238,11 +1248,11 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 17899,
+      "price": 18499,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-black-8gb-ram-128gb-middle-east-version/N70379504V/p/?o=c9b57948a86e41da",
       "image": "https://f.nooncdn.com/p/pzsku/ZAF5B6FFADA89120E56FBZ/45/_/1790850239/4cd6e8b1-5f0c-43af-8f15-9d55e7152628.jpg",
@@ -1251,7 +1261,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 17899,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -1300,7 +1312,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T11:20:44.556Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -1338,7 +1350,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -1361,7 +1373,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": "Amazon.eg",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -1504,7 +1516,7 @@
      },
      {
       "store": "jumia",
-      "price": 53469,
+      "price": 51469,
       "currency": "EGP",
       "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-blue-tax-paid-warranty-2-years-134608812.html",
       "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/21/8806431/1.jpg?4853",
@@ -1513,7 +1525,9 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 53469,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1530,7 +1544,7 @@
      },
      {
       "store": "jumia",
-      "price": 53469,
+      "price": 51469,
       "currency": "EGP",
       "url": "https://www.jumia.com.eg/apple-iphone-15-128gb-black-tax-paid-warranty-2-years-abm-134343369.html",
       "image": "https://eg.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/96/3343431/1.jpg?6566",
@@ -1539,7 +1553,9 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 53469,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1578,7 +1594,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1591,7 +1607,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1604,7 +1620,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1617,7 +1633,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1630,7 +1646,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -1643,7 +1659,7 @@
       "versionLabel": "غير محددة",
       "inStock": true,
       "seller": null,
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "jumia",
@@ -2027,7 +2043,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 13857.35,
+      "price": 13299,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-4gb-ram-128gb-middle-east-version/N70214276V/p/?o=ae4264dd3b5c574f",
       "image": "https://f.nooncdn.com/p/pzsku/Z12A88795FAFFA6771411Z/45/_/1772091265/5801e654-c898-4d02-b8c8-30600ddb5fb4.jpg",
@@ -2036,13 +2052,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z",
-      "prevPrice": 13499,
-      "changedAt": "2026-12-13T11:18:24.314Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 13857.35,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 13943.55,
+      "price": 13299,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-gray-4gb-ram-128gb-middle-east-version/N70214283V/p/?o=b5c330c66393be4a",
       "image": "https://f.nooncdn.com/p/pzsku/Z7101B8F305CC698C10C8Z/45/_/1772091394/d04c745d-d85d-497d-b61a-0809345e7c26.jpg",
@@ -2051,13 +2067,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z",
-      "prevPrice": 13499,
-      "changedAt": "2026-12-13T11:18:24.314Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 13943.55,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 13499,
+      "price": 13299,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-light-blue-4gb-ram-128gb-middle-east-version/N70214272V/p/?o=dfbcf7f0397cb3dd",
       "image": "https://f.nooncdn.com/p/pzsku/Z42343BA7006BCDA9D79BZ/45/_/1772090796/9771d89a-7153-463d-907e-374fa3dbc8b9.jpg",
@@ -2066,11 +2082,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 13499,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 14499,
+      "price": 15221.95,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N70214275V/p/?o=e8b956a4933d08ac",
       "image": "https://f.nooncdn.com/p/pzsku/Z31ECA424BE18ABD648A3Z/45/_/1774535660/afd48ee6-3cda-4f22-ad0e-9a67c06e5e5a.jpg",
@@ -2079,7 +2097,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 14499,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2092,13 +2112,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 14499,
       "changedAt": "2026-12-13T11:18:24.314Z"
      },
      {
       "store": "noon",
-      "price": 14499,
+      "price": 14699,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a17-dual-sim-4g-light-blue-6gb-ram-128gb-middle-east-version/N70214271V/p/?o=b250bd5ed7150e9e",
       "image": "https://f.nooncdn.com/p/pzsku/ZC7A5E2CA5CE49FABEBADZ/45/_/1772091167/e86b6296-ae7a-4b01-9d92-2afebdf016c0.jpg",
@@ -2107,7 +2127,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 14499,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2120,7 +2142,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "K&M The Future Makers",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 15474,
       "changedAt": "2026-12-13T11:18:24.314Z"
      },
@@ -2135,7 +2157,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Dr.Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2210,7 +2232,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-12T09:42:58.384Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2370,7 +2392,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "E-TM Mega  Home",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -2547,7 +2569,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 29870,
+      "price": 30556.15,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a57-dual-sim-awesome-gray-8gb-ram-256gb-5g-middle-east-version/N70320368V/p/?o=f7e111364e4ec26b",
       "image": "https://f.nooncdn.com/p/pzsku/ZCA1AB3E36640939D22A7Z/45/_/1775549733/6261e4aa-da07-46de-a46f-82bae17cf0ab.jpg",
@@ -2556,7 +2578,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "XPRS",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 29870,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2569,7 +2593,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2608,7 +2632,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 33700,
       "changedAt": "2026-12-13T11:18:24.314Z"
      },
@@ -2623,7 +2647,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Zoony Store",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 34500,
       "changedAt": "2026-12-13T11:18:24.314Z"
      }
@@ -2639,7 +2663,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 13390,
+      "price": 14349,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a07-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70270744V/p/?o=b249f09d5d34be8e",
       "image": "https://f.nooncdn.com/p/pzsku/ZED8009CD9D34D40550F2Z/45/_/1772091170/98019420-8068-496f-816f-1b40f7c56b5c.jpg",
@@ -2648,9 +2672,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Radio Talaat",
-      "readAt": "2026-12-13T17:49:52.646Z",
-      "prevPrice": 14349,
-      "changedAt": "2026-12-13T11:18:24.314Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 13390,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -2677,7 +2701,7 @@
      },
      {
       "store": "noon",
-      "price": 21299,
+      "price": 21499,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a",
       "image": "https://f.nooncdn.com/p/pzsku/Z49575101B43A54F02FAEZ/45/_/1790850449/afdfcc8d-c9a0-4a96-8056-2b769958587b.jpg",
@@ -2686,7 +2710,9 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "noon",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 21299,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2817,7 +2843,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Dr.Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -2867,7 +2893,7 @@
     "noon": [
      {
       "store": "noon",
-      "price": 70999,
+      "price": 72500,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/iphone-17-256gb-black-5g-nano-sim-esim-with-facetime-middle-east-version/N70377904V/p/?o=a2641234de73eabf",
       "image": "https://f.nooncdn.com/p/pzsku/Z9842B5D085DE6536065DZ/45/_/1781503036/d0f4f7f8-14c2-4778-bed9-1155f2569267.jpg",
@@ -2876,11 +2902,13 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "2K Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 70999,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
-      "price": 72476.45,
+      "price": 72998.95,
       "currency": "EGP",
       "url": "https://www.noon.com/en-eg/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/?o=f3ad926c9933786c",
       "image": "https://f.nooncdn.com/p/pzsku/ZD98BDEDEFEB3FFF9FD33Z/45/_/1779094073/567196b5-090b-477c-88d7-032e28081452.jpg",
@@ -2889,7 +2917,9 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z",
+      "prevPrice": 72476.45,
+      "changedAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2902,7 +2932,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2915,7 +2945,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Paris store",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 72999.95,
       "changedAt": "2026-12-13T11:18:24.314Z"
      },
@@ -2930,7 +2960,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Dr.Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2943,7 +2973,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Dr.Mobile",
-      "readAt": "2026-12-13T17:49:52.646Z",
+      "readAt": "2026-12-14T03:22:36.047Z",
       "prevPrice": 74229,
       "changedAt": "2026-12-13T11:18:24.314Z"
      },
@@ -2958,7 +2988,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2971,7 +3001,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      },
      {
       "store": "noon",
@@ -2984,7 +3014,7 @@
       "versionLabel": "دولية",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -3007,7 +3037,7 @@
       "versionLabel": "شرق أوسط",
       "inStock": true,
       "seller": "Abo Ali Stores",
-      "readAt": "2026-12-13T17:49:52.646Z"
+      "readAt": "2026-12-14T03:22:36.047Z"
      }
     ]
    }
@@ -3219,8 +3249,8 @@
    }
   }
  ],
- "refreshedAt": "2026-12-13T17:49:52.646Z",
+ "refreshedAt": "2026-12-14T03:22:36.047Z",
  "lastRunCredits": 9,
  "lastMode": "daily",
- "runsSinceFull": 2
+ "runsSinceFull": 3
 }
