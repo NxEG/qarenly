@@ -21,7 +21,7 @@ const dow=new Date().getUTCDay();
 const brands = mode==='full' ? [...allBrands]
   : [...multiBrands, ...(longTailBrands.length?[longTailBrands[dow%longTailBrands.length]]:[])];
 const now=new Date().toISOString();
-let credits=0, seen=0, updated=0, changed=0;
+let credits=0, seen=0, updated=0, changed=0, failed=0; let lastError='';
 const touched=new Set(); const swept=new Set();
 for(const store of Object.keys(BASE)){
   for(const brand of brands){
@@ -30,7 +30,7 @@ for(const store of Object.keys(BASE)){
     try{
       swept.add(store+'|'+brand);
       const r=await fetch(url,{headers:{'x-api-key':KEY}}); credits++;
-      if(!r.ok){ console.error('http',store,brand,r.status); continue; }
+      if(!r.ok){ failed++; lastError=r.status; console.error('http',store,brand,r.status); continue; }
       const j=await r.json();
       for(const item of (j.products||[])){
         const key=norm(item.url||item.link);
@@ -48,6 +48,10 @@ for(const store of Object.keys(BASE)){
   }
 }
 // absence in a sweep never delists an offer: the readAt timestamp is what tells the user how old a price is
+if(failed && seen===0){
+  console.error(JSON.stringify({failed,lastError,note:'no data read; leaving timestamps untouched'}));
+  process.exit(2);
+}
 cat.runsSinceFull = mode==='full' ? 0 : sinceFull+1;
 cat.builtAt=now; cat.refreshedAt=now; cat.lastRunCredits=credits; cat.lastMode=mode;
 await fs.writeFile('data/catalog.json',JSON.stringify(cat,null,1));
