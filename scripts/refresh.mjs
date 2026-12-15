@@ -4,7 +4,7 @@ if(!KEY){console.error('missing APISH_KEY');process.exit(1);}
 const forced=process.argv[2];
 const cat=JSON.parse(await fs.readFile('data/catalog.json','utf8'));
 const hoursSince=(Date.now()-Date.parse(cat.builtAt||0))/36e5;
-if(forced!=='full' && hoursSince<10){ console.log(JSON.stringify({skipped:true,hoursSince:+hoursSince.toFixed(1),reason:'already refreshed'})); process.exit(0); }
+if(forced!=='full' && hoursSince<8){ console.log(JSON.stringify({skipped:true,hoursSince:+hoursSince.toFixed(1),reason:'already refreshed'})); process.exit(0); }
 const sinceFull=cat.runsSinceFull||0;
 const mode = forced==='full' ? 'full' : forced==='daily' ? 'daily' : (sinceFull>=9 ? 'full' : 'daily');
 const BASE={noon:'https://api.api.sh/noon/v1/search',jumia:'https://api.api.sh/jumia/v1/search',amazon:'https://api.api.sh/amazon/v1/search'};
