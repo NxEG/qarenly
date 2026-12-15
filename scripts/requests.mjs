@@ -17,6 +17,7 @@ for(const r of pending){
     const url=`${base}?q=${encodeURIComponent(r.query)}&country=eg&limit=20`+(store==='amazon'?'&domain=amazon.eg':'');
     try{
       const res=await fetch(url,{headers:{'x-api-key':KEY}}); credits++;
+      if(res.status===402){ console.error('no credits: leaving request pending'); r.status='pending'; r.lastError='no_credits'; continue; }
       const j=await res.json();
       for(const p of (j.products||[])){
         const title=(p.name||p.title||'').trim(); const low=title.toLowerCase();
@@ -45,6 +46,7 @@ for(const r of pending){
 <div class="note">النتيجة دي اتقرأت لحظة الطلب من المتاجر، والسعر ممكن يتغير بعدها. مفيش أسعار مخزنة من غير تاريخ.</div>
 </div></section></body></html>`;
   await fs.writeFile(`p/${id}.html`,html);
+  if(r.status==='pending'){ continue; }
   r.status='done'; r.respondedAt=new Date().toISOString(); r.pageId=id; r.ms=Date.now()-started.getTime(); r.rows=rows.length;
   console.log('request',r.query,'rows',rows.length,'ms',r.ms,'credits',credits);
 }
