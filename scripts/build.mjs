@@ -126,7 +126,8 @@ const head=(title,desc,extra='',base='')=>`<!doctype html><html lang="ar" dir="r
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${base}assets/site.css"><script src="${base}assets/config.js"></script>${extra}</head><body>`;
 const nav=(base='')=>`<header class="site"><div class="wrap nav"><a class="logo" href="${base}index.html"><span class="mark">ق</span>قارنلي</a>
-<span class="sp"></span><span class="pill">آخر تحديث: <b>${fmt(readAt)}</b></span></div></header>`;
+<span class="sp"></span><span class="pill">آخر تحديث: <b>${fmt(readAt)}</b></span></div>
+${(Date.now()-readAt.getTime()>24*36e5)?`<div style="background:#FEF3C7;border-top:1px solid #FDE68A;color:#7C2D12;font-size:13px"><div class="wrap" style="padding:8px 18px">التحديث التلقائي للأسعار متوقف مؤقتًا — أحدث سعر مقروء بتاريخ <b>${fmt(readAt)}</b>. كل سعر معروض بتاريخ قراءته، وأي سعر أقدم من ٣ أيام معلَّم «سعر قديم».</div></div>`:''}</header>`;
 
 // index
 const idx=head('قارنلي — أسعار الموبايلات من نون وجوميا وأمازون مصر','مقارنة أسعار الموبايلات في مصر من ثلاثة متاجر، بأسعار حقيقية وتاريخ قراءة لكل سعر. نسخة الشرق الأوسط والدولية مفصولة عن بعضها.')
