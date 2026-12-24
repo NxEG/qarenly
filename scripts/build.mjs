@@ -269,7 +269,11 @@ for(const p of products){
   await fs.writeFile(`p/${p.id}.html`,page);
 }
 // sitemap + robots
-await fs.writeFile('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>/</loc></url>${products.map(p=>`<url><loc>/p/${p.id}.html</loc></url>`).join('')}</urlset>`);
+// loc must be a fully qualified URL: this project site is served from /qarenly/, so a
+// relative "/p/x.html" pointed at the nxeg.github.io root and every one of the 43 locs was
+// outside this sitemap's own path (24 Dec 2026).
+const SITE = 'https://nxeg.github.io/qarenly';
+await fs.writeFile('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc></url>${products.map(p=>`<url><loc>${SITE}/p/${p.id}.html</loc></url>`).join('')}</urlset>`);
 await fs.writeFile('robots.txt','User-agent: *\nAllow: /\n');
 console.log('pages',products.length+1,'stores',stores.join(','),'built',fmt(readAt));
 console.log(products.slice(0,8).map(p=>p.nameAr+' | '+p.cheapest.price).join('\n'));
