@@ -79,3 +79,5 @@ h2.pt{font-size:clamp(20px,3vw,28px);margin:0 0 6px;letter-spacing:-.3px}
 .best-badge{font-size:11.5px;font-weight:800;color:#0B7A5B;background:#DFF7EE;border:1px solid #BFE9D9;padding:2px 8px;border-radius:999px}
 .note{background:#FFFBF0;border:1px solid #FDE7B0;color:#7A5200;border-radius:12px;padding:12px 14px;font-size:13.5px;margin-top:16px}
 .meta{font-size:12.5px;color:var(--muted);margin-top:10px}
+
+/* guard-test: one byte */
